@@ -55,11 +55,11 @@
                       "Entity": "Indicators"
                     }
                   },
-                  "Property": "Consumer confidence"
+                  "Property": "Consumer confidence (balance)"
                 }
               },
-              "queryRef": "Indicators.Consumer confidence",
-              "nativeQueryRef": "Consumer confidence"
+              "queryRef": "Indicators.Consumer confidence (balance)",
+              "nativeQueryRef": "Consumer confidence (balance)"
             }
           ]
         }

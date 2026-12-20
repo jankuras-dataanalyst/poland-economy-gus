@@ -27,20 +27,20 @@ table 'Wages vs Prices'
 
 	/// Change of the real wage between the first and the last month of the selected period.
 	measure 'Real Wage Change vs Start %' =
-			VAR FirstDate = MIN('Wages vs Prices'[date])
-			VAR LastDate = MAX('Wages vs Prices'[date])
-			VAR StartWage = CALCULATE(AVERAGE('Wages vs Prices'[wage_in_2010_prices]), REMOVEFILTERS('Date'), 'Wages vs Prices'[date] = FirstDate)
-			VAR EndWage = CALCULATE(AVERAGE('Wages vs Prices'[wage_in_2010_prices]), REMOVEFILTERS('Date'), 'Wages vs Prices'[date] = LastDate)
+			VAR FirstMonth = MIN('Wages vs Prices'[date])
+			VAR NewestMonth = MAX('Wages vs Prices'[date])
+			VAR StartWage = CALCULATE(AVERAGE('Wages vs Prices'[wage_in_2010_prices]), REMOVEFILTERS('Date'), 'Wages vs Prices'[date] = FirstMonth)
+			VAR EndWage = CALCULATE(AVERAGE('Wages vs Prices'[wage_in_2010_prices]), REMOVEFILTERS('Date'), 'Wages vs Prices'[date] = NewestMonth)
 			RETURN
 			    DIVIDE(EndWage, StartWage) * 100 - 100
 		formatString: +0.0;-0.0;0.0
 		displayFolder: Wages
 
 	measure 'Prices Change vs Start %' =
-			VAR FirstDate = MIN('Wages vs Prices'[date])
-			VAR LastDate = MAX('Wages vs Prices'[date])
-			VAR StartLevel = CALCULATE(AVERAGE('Wages vs Prices'[price_level_jan2010_100]), REMOVEFILTERS('Date'), 'Wages vs Prices'[date] = FirstDate)
-			VAR EndLevel = CALCULATE(AVERAGE('Wages vs Prices'[price_level_jan2010_100]), REMOVEFILTERS('Date'), 'Wages vs Prices'[date] = LastDate)
+			VAR FirstMonth = MIN('Wages vs Prices'[date])
+			VAR NewestMonth = MAX('Wages vs Prices'[date])
+			VAR StartLevel = CALCULATE(AVERAGE('Wages vs Prices'[price_level_jan2010_100]), REMOVEFILTERS('Date'), 'Wages vs Prices'[date] = FirstMonth)
+			VAR EndLevel = CALCULATE(AVERAGE('Wages vs Prices'[price_level_jan2010_100]), REMOVEFILTERS('Date'), 'Wages vs Prices'[date] = NewestMonth)
 			RETURN
 			    DIVIDE(EndLevel, StartLevel) * 100 - 100
 		formatString: +0.0;-0.0;0.0

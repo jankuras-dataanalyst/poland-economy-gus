@@ -1,7 +1,7 @@
 table Indicators
 
 	/// Value of the selected series (as published by GUS).
-	measure Value = AVERAGE(Indicators[value])
+	measure 'Average Value' = AVERAGE(Indicators[value])
 		formatString: #,0.0
 		displayFolder: Explorer
 
@@ -11,16 +11,16 @@ table Indicators
 
 	/// Value in the newest month (or quarter) of the selected period.
 	measure 'Latest Value' =
-			VAR LastDate = [Last Date]
+			VAR NewestMonth = [Last Date]
 			RETURN
-			    CALCULATE([Value], REMOVEFILTERS('Date'), Indicators[date] = LastDate)
+			    CALCULATE([Average Value], REMOVEFILTERS('Date'), Indicators[date] = NewestMonth)
 		formatString: #,0.0
 		displayFolder: Explorer
 
 	measure 'Value Year Ago' =
-			VAR LastDate = [Last Date]
+			VAR NewestMonth = [Last Date]
 			RETURN
-			    CALCULATE([Value], REMOVEFILTERS('Date'), Indicators[date] = EDATE(LastDate, -12))
+			    CALCULATE([Average Value], REMOVEFILTERS('Date'), Indicators[date] = EDATE(NewestMonth, -12))
 		formatString: #,0.0
 		displayFolder: Explorer
 
@@ -39,7 +39,7 @@ table Indicators
 	/// Index series are shown as % change (value - 100), other series as published.
 	measure 'Chart Value' =
 			VAR ValueType = SELECTEDVALUE(Series[value_type])
-			VAR MonthValue = [Value]
+			VAR MonthValue = [Average Value]
 			RETURN
 			    IF(
 			        ValueType IN {"index_yoy", "index_mom"} && NOT ISBLANK(MonthValue),
@@ -104,28 +104,28 @@ table Indicators
 		displayFolder: Latest
 
 	measure 'Inflation (CPI, % y/y)' =
-			VAR MonthIndex = CALCULATE([Value], Series[series_id] = "cpi_yoy")
+			VAR MonthIndex = CALCULATE([Average Value], Series[series_id] = "cpi_yoy")
 			RETURN
 			    IF(NOT ISBLANK(MonthIndex), MonthIndex - 100)
 		formatString: #,0.0
 		displayFolder: Time series
 
-	measure 'NBP reference rate (%)' = CALCULATE([Value], Series[series_id] = "nbp_reference_rate")
+	measure 'NBP reference rate (%)' = CALCULATE([Average Value], Series[series_id] = "nbp_reference_rate")
 		formatString: #,0.0
 		displayFolder: Time series
 
-	measure 'Unemployment rate (%)' = CALCULATE([Value], Series[series_id] = "unemployment_rate")
+	measure 'Unemployment rate (%)' = CALCULATE([Average Value], Series[series_id] = "unemployment_rate")
 		formatString: #,0.0
 		displayFolder: Time series
 
 	measure 'Retail sales, real (% y/y)' =
-			VAR MonthIndex = CALCULATE([Value], Series[series_id] = "retail_sales_yoy")
+			VAR MonthIndex = CALCULATE([Average Value], Series[series_id] = "retail_sales_yoy")
 			RETURN
 			    IF(NOT ISBLANK(MonthIndex), MonthIndex - 100)
 		formatString: #,0.0
 		displayFolder: Time series
 
-	measure 'Consumer confidence' = CALCULATE([Value], Series[series_id] = "consumer_confidence")
+	measure 'Consumer confidence (balance)' = CALCULATE([Average Value], Series[series_id] = "consumer_confidence")
 		formatString: #,0.0
 		displayFolder: Time series
 
