@@ -1,0 +1,39 @@
+name: Update GUS data
+
+# GUS publishes a new Statistical Bulletin about once a month.
+# We check every Monday; if there is nothing new, the script stops after a few seconds.
+on:
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install libraries
+        run: pip install -r requirements.txt
+
+      - name: Download and process the newest bulletin
+        run: python update_data.py
+
+      - name: Save new data to the repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No new data."
+          else
+            git commit -m "Data update from GUS bulletin"
+            git push
+          fi

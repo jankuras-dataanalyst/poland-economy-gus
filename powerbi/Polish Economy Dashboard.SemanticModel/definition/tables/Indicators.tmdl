@@ -1,0 +1,168 @@
+table Indicators
+
+	/// Value of the selected series (as published by GUS).
+	measure Value = AVERAGE(Indicators[value])
+		formatString: #,0.0
+		displayFolder: Explorer
+
+	measure 'Last Date' = MAX(Indicators[date])
+		formatString: mmm yyyy
+		displayFolder: Explorer
+
+	/// Value in the newest month (or quarter) of the selected period.
+	measure 'Latest Value' =
+			VAR LastDate = [Last Date]
+			RETURN
+			    CALCULATE([Value], REMOVEFILTERS('Date'), Indicators[date] = LastDate)
+		formatString: #,0.0
+		displayFolder: Explorer
+
+	measure 'Value Year Ago' =
+			VAR LastDate = [Last Date]
+			RETURN
+			    CALCULATE([Value], REMOVEFILTERS('Date'), Indicators[date] = EDATE(LastDate, -12))
+		formatString: #,0.0
+		displayFolder: Explorer
+
+	/// For indices published as 'same period last year = 100' this is value - 100; for levels it is the change vs 12 months earlier.
+	measure 'Change vs Year Ago %' =
+			VAR ValueType = SELECTEDVALUE(Series[value_type])
+			RETURN
+			    SWITCH(
+			        ValueType,
+			        "index_yoy", [Latest Value] - 100,
+			        "level", DIVIDE([Latest Value], [Value Year Ago]) * 100 - 100
+			    )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Explorer
+
+	/// Index series are shown as % change (value - 100), other series as published.
+	measure 'Chart Value' =
+			VAR ValueType = SELECTEDVALUE(Series[value_type])
+			VAR MonthValue = [Value]
+			RETURN
+			    IF(
+			        ValueType IN {"index_yoy", "index_mom"} && NOT ISBLANK(MonthValue),
+			        MonthValue - 100,
+			        MonthValue
+			    )
+		formatString: #,0.0
+		displayFolder: Explorer
+
+	measure 'Data As Of' = "GUS Statistical Bulletin · data up to " & FORMAT(CALCULATE(MAX(Indicators[date]), REMOVEFILTERS()), "mmmm yyyy")
+		displayFolder: Explorer
+
+	measure 'Inflation %' =
+			VAR LatestIndex = CALCULATE([Latest Value], Series[series_id] = "cpi_yoy")
+			RETURN
+			    IF(NOT ISBLANK(LatestIndex), LatestIndex - 100)
+		formatString: #,0.0
+		displayFolder: Latest
+
+	measure 'NBP Reference Rate %' = CALCULATE([Latest Value], Series[series_id] = "nbp_reference_rate")
+		formatString: 0.00
+		displayFolder: Latest
+
+	measure 'Unemployment Rate %' = CALCULATE([Latest Value], Series[series_id] = "unemployment_rate")
+		formatString: #,0.0
+		displayFolder: Latest
+
+	measure 'Average Wage PLN' = CALCULATE([Latest Value], Series[series_id] = "wage")
+		formatString: #,0
+		displayFolder: Latest
+
+	measure 'Real Wage Growth %' =
+			VAR LatestIndex = CALCULATE([Latest Value], Series[series_id] = "real_wage_yoy")
+			RETURN
+			    IF(NOT ISBLANK(LatestIndex), LatestIndex - 100)
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Latest
+
+	measure 'GDP Growth %' =
+			VAR LatestIndex = CALCULATE([Latest Value], Series[series_id] = "gdp_yoy")
+			RETURN
+			    IF(NOT ISBLANK(LatestIndex), LatestIndex - 100)
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Latest
+
+	measure 'Industrial Production %' =
+			VAR LatestIndex = CALCULATE([Latest Value], Series[series_id] = "industrial_production_yoy")
+			RETURN
+			    IF(NOT ISBLANK(LatestIndex), LatestIndex - 100)
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Latest
+
+	measure 'Retail Sales %' =
+			VAR LatestIndex = CALCULATE([Latest Value], Series[series_id] = "retail_sales_yoy")
+			RETURN
+			    IF(NOT ISBLANK(LatestIndex), LatestIndex - 100)
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Latest
+
+	measure 'Consumer Confidence' = CALCULATE([Latest Value], Series[series_id] = "consumer_confidence")
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Latest
+
+	measure 'Inflation (CPI, % y/y)' =
+			VAR MonthIndex = CALCULATE([Value], Series[series_id] = "cpi_yoy")
+			RETURN
+			    IF(NOT ISBLANK(MonthIndex), MonthIndex - 100)
+		formatString: #,0.0
+		displayFolder: Time series
+
+	measure 'NBP reference rate (%)' = CALCULATE([Value], Series[series_id] = "nbp_reference_rate")
+		formatString: #,0.0
+		displayFolder: Time series
+
+	measure 'Unemployment rate (%)' = CALCULATE([Value], Series[series_id] = "unemployment_rate")
+		formatString: #,0.0
+		displayFolder: Time series
+
+	measure 'Retail sales, real (% y/y)' =
+			VAR MonthIndex = CALCULATE([Value], Series[series_id] = "retail_sales_yoy")
+			RETURN
+			    IF(NOT ISBLANK(MonthIndex), MonthIndex - 100)
+		formatString: #,0.0
+		displayFolder: Time series
+
+	measure 'Consumer confidence' = CALCULATE([Value], Series[series_id] = "consumer_confidence")
+		formatString: #,0.0
+		displayFolder: Time series
+
+	column series_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: series_id
+
+	column period
+		dataType: string
+		summarizeBy: none
+		sourceColumn: period
+
+	column date
+		dataType: dateTime
+		formatString: mmm yyyy
+		isHidden
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column value
+		dataType: double
+		formatString: #,0.0
+		summarizeBy: none
+		sourceColumn: value
+
+	partition Indicators = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(Web.Contents(BaseUrl & "data/indicators.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+			    Typed = Table.TransformColumnTypes(Headers, {{"series_id", type text}, {"period", type text}, {"date", type date}, {"value", type number}}, "en-US")
+			in
+			    Typed
+
+	annotation PBI_ResultType = Table

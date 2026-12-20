@@ -1,0 +1,46 @@
+table Series
+
+	column series_id
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: series_id
+
+	column name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: name
+
+	column category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: category
+
+	column unit
+		dataType: string
+		summarizeBy: none
+		sourceColumn: unit
+
+	column value_type
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: value_type
+
+	column frequency
+		dataType: string
+		summarizeBy: none
+		sourceColumn: frequency
+
+	partition Series = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(Web.Contents(BaseUrl & "series.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+			    Typed = Table.TransformColumnTypes(Headers, {{"series_id", type text}, {"name", type text}, {"category", type text}, {"unit", type text}, {"value_type", type text}, {"frequency", type text}}, "en-US"),
+			    Selected = Table.SelectColumns(Typed, {"series_id", "name", "category", "unit", "value_type", "frequency"})
+			in
+			    Selected
+
+	annotation PBI_ResultType = Table

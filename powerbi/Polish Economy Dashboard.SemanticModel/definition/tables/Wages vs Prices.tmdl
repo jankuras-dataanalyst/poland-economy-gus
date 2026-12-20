@@ -1,0 +1,110 @@
+table 'Wages vs Prices'
+
+	measure 'Wage (PLN)' = AVERAGE('Wages vs Prices'[wage_pln])
+		formatString: #,0
+		displayFolder: Wages
+
+	/// Average wage divided by the price level (January 2010 = 100), built in SQL from monthly CPI.
+	measure 'Wage in 2010 prices (PLN)' = AVERAGE('Wages vs Prices'[wage_in_2010_prices])
+		formatString: #,0
+		displayFolder: Wages
+
+	measure 'Real wage growth (% y/y)' = AVERAGE('Wages vs Prices'[real_wage_growth_pct_gus])
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Wages
+
+	measure 'Nominal wage growth (% y/y)' = AVERAGE('Wages vs Prices'[wage_growth_pct])
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Wages
+
+	measure 'Price level (Jan 2010 = 100)' = AVERAGE('Wages vs Prices'[price_level_jan2010_100])
+		formatString: #,0.0
+		displayFolder: Wages
+
+	measure 'Wage Last Date' = MAX('Wages vs Prices'[date])
+		formatString: mmm yyyy
+		displayFolder: Wages
+
+	/// Change of the real wage between the first and the last month of the selected period.
+	measure 'Real Wage Change vs Start %' =
+			VAR FirstDate = MIN('Wages vs Prices'[date])
+			VAR LastDate = MAX('Wages vs Prices'[date])
+			VAR StartWage = CALCULATE(AVERAGE('Wages vs Prices'[wage_in_2010_prices]), REMOVEFILTERS('Date'), 'Wages vs Prices'[date] = FirstDate)
+			VAR EndWage = CALCULATE(AVERAGE('Wages vs Prices'[wage_in_2010_prices]), REMOVEFILTERS('Date'), 'Wages vs Prices'[date] = LastDate)
+			RETURN
+			    DIVIDE(EndWage, StartWage) * 100 - 100
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Wages
+
+	measure 'Prices Change vs Start %' =
+			VAR FirstDate = MIN('Wages vs Prices'[date])
+			VAR LastDate = MAX('Wages vs Prices'[date])
+			VAR StartLevel = CALCULATE(AVERAGE('Wages vs Prices'[price_level_jan2010_100]), REMOVEFILTERS('Date'), 'Wages vs Prices'[date] = FirstDate)
+			VAR EndLevel = CALCULATE(AVERAGE('Wages vs Prices'[price_level_jan2010_100]), REMOVEFILTERS('Date'), 'Wages vs Prices'[date] = LastDate)
+			RETURN
+			    DIVIDE(EndLevel, StartLevel) * 100 - 100
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Wages
+
+	column date
+		dataType: dateTime
+		formatString: mmm yyyy
+		isHidden
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column wage_pln
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: wage_pln
+
+	column price_level_jan2010_100
+		dataType: double
+		formatString: #,0.0
+		summarizeBy: none
+		sourceColumn: price_level_jan2010_100
+
+	column wage_in_2010_prices
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: wage_in_2010_prices
+
+	column wage_growth_pct
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		summarizeBy: none
+		sourceColumn: wage_growth_pct
+
+	column inflation_pct
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		summarizeBy: none
+		sourceColumn: inflation_pct
+
+	column real_wage_growth_pct
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		summarizeBy: none
+		sourceColumn: real_wage_growth_pct
+
+	column real_wage_growth_pct_gus
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		summarizeBy: none
+		sourceColumn: real_wage_growth_pct_gus
+
+	partition 'Wages vs Prices' = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(Web.Contents(BaseUrl & "data/reports/wages_vs_prices.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+			    Typed = Table.TransformColumnTypes(Headers, {{"date", type date}, {"wage_pln", type number}, {"price_level_jan2010_100", type number}, {"wage_in_2010_prices", type number}, {"wage_growth_pct", type number}, {"inflation_pct", type number}, {"real_wage_growth_pct", type number}, {"real_wage_growth_pct_gus", type number}}, "en-US")
+			in
+			    Typed
+
+	annotation PBI_ResultType = Table

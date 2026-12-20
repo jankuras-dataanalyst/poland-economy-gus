@@ -1,0 +1,92 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "wg_line",
+  "position": {
+    "x": 20,
+    "y": 194,
+    "z": 6000,
+    "width": 760,
+    "height": 506,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Date"
+                    }
+                  },
+                  "Property": "Month Start"
+                }
+              },
+              "queryRef": "Date.Month Start",
+              "nativeQueryRef": "Month Start"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Wages vs Prices"
+                    }
+                  },
+                  "Property": "Wage (PLN)"
+                }
+              },
+              "queryRef": "Wages vs Prices.Wage (PLN)",
+              "nativeQueryRef": "Wage (PLN)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Wages vs Prices"
+                    }
+                  },
+                  "Property": "Wage in 2010 prices (PLN)"
+                }
+              },
+              "queryRef": "Wages vs Prices.Wage in 2010 prices (PLN)",
+              "nativeQueryRef": "Wage in 2010 prices (PLN)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Average wage: in PLN and in January 2010 prices'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,50 @@
+series_id,table,frequency,column,name,category,unit,value_type,on_website,check_title,check_unit
+population,1,M,1,Population,Demography,thousand people,level,no,ludność,tysiące osób
+employment,1,M,2,Average paid employment (enterprise sector),Labour market,thousand FTE,level,no,przeciętne zatrudnienie,tysiące etatów
+employment_yoy,1,M,4,Average paid employment (enterprise sector),Labour market,index (same period last year = 100),index_yoy,no,przeciętne zatrudnienie,a
+unemployment_rate,1,M,6,Registered unemployment rate,Labour market,%,level,yes,stopa bezrobocia rejestrowanego,%
+wage,1,M,7,Average gross wage (enterprise sector),Wages and pensions,PLN,level,yes,nominalne,zł pln
+wage_yoy,1,M,8,Average gross wage (enterprise sector) nominal,Wages and pensions,index (same period last year = 100),index_yoy,no,nominalne,a
+real_wage_yoy,1,M,11,Average gross wage (enterprise sector) real,Wages and pensions,index (same period last year = 100),index_yoy,yes,realne,a
+pension,1,M,13,Average gross pension (non-agricultural system),Wages and pensions,PLN,level,no,emerytura,zł pln
+real_pension_yoy,1,M,17,Average gross pension (non-agricultural system) real,Wages and pensions,index (same period last year = 100),index_yoy,no,realna,a
+money_supply_m3,1,M,27,Money supply M3,Money and interest rates,billion PLN,level,no,m3,miliardy zł
+nbp_reference_rate,1,M,30,NBP reference interest rate,Money and interest rates,%,level,yes,referencyjna,%
+ppi_yoy,1,M,47,Producer prices in industry (PPI),Prices,index (same period last year = 100),index_yoy,no,wskaźniki cen produkcji sprzedanej przemysłu,a
+cpi_yoy,1,M,65,Consumer prices (CPI),Prices,index (same period last year = 100),index_yoy,yes,usług konsumpcyjnych,a
+cpi_mom,1,M,66,Consumer prices (CPI) month on month,Prices,index (previous month = 100),index_mom,no,usług konsumpcyjnych,b
+eur_pln,1,M,73,Average EUR exchange rate (per 100 EUR),Money and interest rates,PLN,level,no,100 eur,zł pln
+usd_pln,1,M,74,Average USD exchange rate (per 100 USD),Money and interest rates,PLN,level,no,100 usd,zł pln
+industrial_production_yoy,1,M,82,Industrial production,Industry and construction,index (same period last year = 100),index_yoy,yes,produkcja sprzedana przemysłu,a
+manufacturing_yoy,1,M,84,Manufacturing production,Industry and construction,index (same period last year = 100),index_yoy,no,przetwórstwo przemysłowe,a
+construction_yoy,1,M,87,Construction output,Industry and construction,index (same period last year = 100),index_yoy,no,produkcja budowlano-montażowa,a
+industrial_production_sa,1,M,94,Industrial production (seasonally adjusted),Industry and construction,index (2021 = 100),index_2021,no,wyrównana sezonowo,i
+industrial_orders_yoy,1,M,113,New orders in industry,Industry and construction,index (same period last year = 100),index_yoy,no,nowe zamówienia,a
+hard_coal,1,M,118,Hard coal production,Energy,thousand tonnes,level,no,węgla kamiennego,tysiące ton
+electricity,1,M,120,Electricity production,Energy,GWh,level,no,energii elektrycznej,gwh
+dwellings_completed,1,M,122,Dwellings completed,Housing,dwellings,level,yes,mieszkania oddane,sztuki
+retail_sales_yoy,1,M,128,Retail sales (constant prices),Retail,index (same period last year = 100),index_yoy,yes,sprzedaż detaliczna towarów,a
+exports,1,M,132,Exports,Foreign trade,million PLN,level,no,eksport,miliony zł
+imports,1,M,133,Imports,Foreign trade,million PLN,level,no,import,miliony zł
+trade_balance,1,M,134,Trade balance,Foreign trade,million PLN,level,no,saldo,miliony zł
+gdp_yoy,1,Q,1,GDP (real),GDP,index (same period last year = 100),index_yoy,yes,produkt krajowy brutto,a
+household_consumption_yoy,1,Q,3,Household consumption (real),GDP,index (same period last year = 100),index_yoy,no,spożycie,a
+investment_yoy,1,Q,4,Gross fixed capital formation (real),GDP,index (same period last year = 100),index_yoy,no,nakłady brutto na środki trwałe,a
+gdp_qoq_sa,1,Q,5,GDP (real; seasonally adjusted) quarter on quarter,GDP,index (previous quarter = 100),index_mom,no,wyrównany sezonowo,b
+retail_total_real_yoy,54,M,21,Retail sales: total,Retail,index (same period last year = 100),index_yoy,no,(constant prices) | ogółem,analogiczny okres
+retail_cars_real_yoy,54,M,22,Retail sales: motor vehicles and parts,Retail,index (same period last year = 100),index_yoy,no,(constant prices) | pojazdy samochodowe,analogiczny okres
+retail_fuels_real_yoy,54,M,23,Retail sales: fuels,Retail,index (same period last year = 100),index_yoy,no,(constant prices) | paliwa,analogiczny okres
+retail_food_real_yoy,54,M,24,Retail sales: food and beverages,Retail,index (same period last year = 100),index_yoy,no,(constant prices) | żywność,analogiczny okres
+retail_pharma_real_yoy,54,M,26,Retail sales: pharmaceuticals and cosmetics,Retail,index (same period last year = 100),index_yoy,no,(constant prices) | farmaceutyki,analogiczny okres
+retail_clothing_real_yoy,54,M,27,Retail sales: clothing and footwear,Retail,index (same period last year = 100),index_yoy,no,(constant prices) | tekstylia,analogiczny okres
+retail_furniture_real_yoy,54,M,28,Retail sales: furniture and electronics,Retail,index (same period last year = 100),index_yoy,no,(constant prices) | meble,analogiczny okres
+retail_books_real_yoy,54,M,29,Retail sales: books and press,Retail,index (same period last year = 100),index_yoy,no,(constant prices) | prasa,analogiczny okres
+retail_other_real_yoy,54,M,30,Retail sales: other,Retail,index (same period last year = 100),index_yoy,no,(constant prices) | pozostałe,analogiczny okres
+consumer_confidence,61,M,1,Current consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers),balance,yes,bieżący wskaźnik ufności,[-]
+consumer_confidence_leading,61,M,2,Leading consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers),balance,no,wyprzedzający wskaźnik ufności,[-]
+sentiment_household_finances,61,M,3,Household finances in the next 12 months,Consumer sentiment,balance (positive minus negative answers),balance,no,sytuacji finansowej gospodarstwa domowego,[-]
+sentiment_economy,61,M,4,Economic situation in the next 12 months,Consumer sentiment,balance (positive minus negative answers),balance,no,ogólnej sytuacji ekonomicznej,[-]
+sentiment_prices,61,M,5,Consumer prices in the next 12 months,Consumer sentiment,balance (positive minus negative answers),balance,no,zmiany cen konsumpcyjnych,[-]
+sentiment_unemployment,61,M,6,Unemployment in the next 12 months (inverted),Consumer sentiment,balance (positive minus negative answers),balance,no,poziomu bezrobocia,[-]
+sentiment_big_purchases,61,M,7,Major purchases in the near future,Consumer sentiment,balance (positive minus negative answers),balance,no,ważne zakupy,[-]
+sentiment_saving,61,M,8,Saving money in the future,Consumer sentiment,balance (positive minus negative answers),balance,no,oszczędzanie pieniędzy,[-]

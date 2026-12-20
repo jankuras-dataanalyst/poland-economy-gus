@@ -1,0 +1,11 @@
+relationship indicators_series
+	fromColumn: Indicators.series_id
+	toColumn: Series.series_id
+
+relationship indicators_date
+	fromColumn: Indicators.date
+	toColumn: Date.Date
+
+relationship wages_date
+	fromColumn: 'Wages vs Prices'.date
+	toColumn: Date.Date
