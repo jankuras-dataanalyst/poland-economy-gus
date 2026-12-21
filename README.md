@@ -107,3 +107,11 @@ powerbi/              Power BI project
 ```
 
 Source: [GUS, Statistical Bulletin](https://stat.gov.pl/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/).
+
+## License
+
+Code: [MIT License](LICENSE), © 2026 Jan Kuraś.
+
+Data in `data/` comes from the Statistical Bulletin of Statistics Poland. Source: GUS. GUS data may be reused with attribution to the source.
+
+This is portfolio work, not financial or investment advice.
