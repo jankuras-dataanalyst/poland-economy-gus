@@ -1,46 +1,54 @@
 table Series
+	lineageTag: fbb92f00-f90a-449c-8989-7b34395c4047
 
 	column series_id
 		dataType: string
 		isKey
+		lineageTag: 6f4d3625-b5b1-45f5-a248-6e6d57f1bebb
 		summarizeBy: none
 		sourceColumn: series_id
 
 	column name
 		dataType: string
+		lineageTag: 82b13b89-ab62-432e-bb71-f455e677598e
 		summarizeBy: none
 		sourceColumn: name
 
 	column category
 		dataType: string
+		lineageTag: 6eafa5bb-f1e4-4961-8053-b8a1b9057762
 		summarizeBy: none
 		sourceColumn: category
 
 	column unit
 		dataType: string
+		lineageTag: 4a74aa87-80c0-4e77-8d07-1dbbde110a00
 		summarizeBy: none
 		sourceColumn: unit
 
 	column value_type
 		dataType: string
 		isHidden
+		lineageTag: f4e49513-18d0-45b5-8379-e225e0d05af1
 		summarizeBy: none
 		sourceColumn: value_type
 
 	column frequency
 		dataType: string
+		lineageTag: 4822d424-259a-4e1f-afc1-bc0fdbc952cb
 		summarizeBy: none
 		sourceColumn: frequency
 
 	partition Series = m
 		mode: import
 		source =
-			let
-			    Source = Csv.Document(Web.Contents(BaseUrl & "series.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
-			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
-			    Typed = Table.TransformColumnTypes(Headers, {{"series_id", type text}, {"name", type text}, {"category", type text}, {"unit", type text}, {"value_type", type text}, {"frequency", type text}}, "en-US"),
-			    Selected = Table.SelectColumns(Typed, {"series_id", "name", "category", "unit", "value_type", "frequency"})
-			in
-			    Selected
+				let
+				    Source = Csv.Document(Web.Contents(BaseUrl & "series.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"series_id", type text}, {"name", type text}, {"category", type text}, {"unit", type text}, {"value_type", type text}, {"frequency", type text}}, "en-US"),
+				    Selected = Table.SelectColumns(Typed, {"series_id", "name", "category", "unit", "value_type", "frequency"})
+				in
+				    Selected
 
 	annotation PBI_ResultType = Table
+

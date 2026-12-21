@@ -1,44 +1,52 @@
 table 'Retail Categories'
+	lineageTag: 5bb9de34-ce78-414b-a970-7ec3e2571f94
 
 	measure 'Growth last 12 months (%)' = AVERAGE('Retail Categories'[avg_growth_last_12m_pct])
 		formatString: +0.0;-0.0;0.0
 		displayFolder: Retail
+		lineageTag: cc1efba4-fcea-4d20-abd9-6b5eee9cfe6d
 
 	measure 'Growth last 3 months (%)' = AVERAGE('Retail Categories'[avg_growth_last_3m_pct])
 		formatString: +0.0;-0.0;0.0
 		displayFolder: Retail
+		lineageTag: 572c4dc8-297c-4345-9361-66ac265316d6
 
 	column category
 		dataType: string
+		lineageTag: ba1ce731-b76c-436b-96ad-25a2eba55745
 		summarizeBy: none
 		sourceColumn: category
 
 	column avg_growth_last_12m_pct
 		dataType: double
 		formatString: +0.0;-0.0;0.0
+		lineageTag: 06444bb0-71ac-404c-a337-747c719b15ee
 		summarizeBy: none
 		sourceColumn: avg_growth_last_12m_pct
 
 	column avg_growth_last_3m_pct
 		dataType: double
 		formatString: +0.0;-0.0;0.0
+		lineageTag: 8561be36-c57b-4c94-9025-40e3c805624c
 		summarizeBy: none
 		sourceColumn: avg_growth_last_3m_pct
 
 	column rank_12m
 		dataType: int64
 		formatString: 0
+		lineageTag: 0a9cac64-ad03-4d51-8d2b-f0467c469e91
 		summarizeBy: none
 		sourceColumn: rank_12m
 
 	partition 'Retail Categories' = m
 		mode: import
 		source =
-			let
-			    Source = Csv.Document(Web.Contents(BaseUrl & "data/reports/retail_categories.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
-			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
-			    Typed = Table.TransformColumnTypes(Headers, {{"category", type text}, {"avg_growth_last_12m_pct", type number}, {"avg_growth_last_3m_pct", type number}, {"rank_12m", Int64.Type}}, "en-US")
-			in
-			    Typed
+				let
+				    Source = Csv.Document(Web.Contents(BaseUrl & "data/reports/retail_categories.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"category", type text}, {"avg_growth_last_12m_pct", type number}, {"avg_growth_last_3m_pct", type number}, {"rank_12m", Int64.Type}}, "en-US")
+				in
+				    Typed
 
 	annotation PBI_ResultType = Table
+

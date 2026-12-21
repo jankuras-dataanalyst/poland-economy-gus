@@ -1,13 +1,16 @@
 table Indicators
+	lineageTag: 1beb46fc-ea0c-430f-9d06-1704ff467b05
 
 	/// Value of the selected series (as published by GUS).
 	measure 'Average Value' = AVERAGE(Indicators[value])
 		formatString: #,0.0
 		displayFolder: Explorer
+		lineageTag: 9b08085d-6934-4043-9699-9f941027ec12
 
 	measure 'Last Date' = MAX(Indicators[date])
 		formatString: mmm yyyy
 		displayFolder: Explorer
+		lineageTag: 2f37a8fc-cf21-4e6e-b80c-0e4ca4ad8a97
 
 	/// Value in the newest month (or quarter) of the selected period.
 	measure 'Latest Value' =
@@ -16,6 +19,7 @@ table Indicators
 			    CALCULATE([Average Value], REMOVEFILTERS('Date'), Indicators[date] = NewestMonth)
 		formatString: #,0.0
 		displayFolder: Explorer
+		lineageTag: 33655a92-4a20-4d95-9e3a-f1bbcb999066
 
 	measure 'Value Year Ago' =
 			VAR NewestMonth = [Last Date]
@@ -23,6 +27,7 @@ table Indicators
 			    CALCULATE([Average Value], REMOVEFILTERS('Date'), Indicators[date] = EDATE(NewestMonth, -12))
 		formatString: #,0.0
 		displayFolder: Explorer
+		lineageTag: 312a3f58-2052-4da2-8cb1-b738bd461a6b
 
 	/// For indices published as 'same period last year = 100' this is value - 100; for levels it is the change vs 12 months earlier.
 	measure 'Change vs Year Ago %' =
@@ -35,6 +40,7 @@ table Indicators
 			    )
 		formatString: +0.0;-0.0;0.0
 		displayFolder: Explorer
+		lineageTag: 9966a6c6-4f1a-4664-979b-de8456d2e3e3
 
 	/// Index series are shown as % change (value - 100), other series as published.
 	measure 'Chart Value' =
@@ -48,9 +54,11 @@ table Indicators
 			    )
 		formatString: #,0.0
 		displayFolder: Explorer
+		lineageTag: e34d234d-c648-4f3d-8a76-0112df0e8d84
 
 	measure 'Data As Of' = "GUS Statistical Bulletin · data up to " & FORMAT(CALCULATE(MAX(Indicators[date]), REMOVEFILTERS()), "mmmm yyyy")
 		displayFolder: Explorer
+		lineageTag: a4bfdec2-d580-4fd1-a40c-f132867a7edd
 
 	measure 'Inflation %' =
 			VAR LatestIndex = CALCULATE([Latest Value], Series[series_id] = "cpi_yoy")
@@ -58,18 +66,22 @@ table Indicators
 			    IF(NOT ISBLANK(LatestIndex), LatestIndex - 100)
 		formatString: #,0.0
 		displayFolder: Latest
+		lineageTag: 6beb58ff-c653-4c19-a6ee-d5730ccf5342
 
 	measure 'NBP Reference Rate %' = CALCULATE([Latest Value], Series[series_id] = "nbp_reference_rate")
 		formatString: 0.00
 		displayFolder: Latest
+		lineageTag: 7f8199dd-b84b-418a-ba71-6517263ca5b0
 
 	measure 'Unemployment Rate %' = CALCULATE([Latest Value], Series[series_id] = "unemployment_rate")
 		formatString: #,0.0
 		displayFolder: Latest
+		lineageTag: 61ab315e-d3ac-40b7-a0d7-10b7857ae73e
 
 	measure 'Average Wage PLN' = CALCULATE([Latest Value], Series[series_id] = "wage")
 		formatString: #,0
 		displayFolder: Latest
+		lineageTag: 1a448ddf-843f-4599-bc14-b9f76f0e178a
 
 	measure 'Real Wage Growth %' =
 			VAR LatestIndex = CALCULATE([Latest Value], Series[series_id] = "real_wage_yoy")
@@ -77,6 +89,7 @@ table Indicators
 			    IF(NOT ISBLANK(LatestIndex), LatestIndex - 100)
 		formatString: +0.0;-0.0;0.0
 		displayFolder: Latest
+		lineageTag: a0df79db-500d-44da-b51a-c783a71852f7
 
 	measure 'GDP Growth %' =
 			VAR LatestIndex = CALCULATE([Latest Value], Series[series_id] = "gdp_yoy")
@@ -84,6 +97,7 @@ table Indicators
 			    IF(NOT ISBLANK(LatestIndex), LatestIndex - 100)
 		formatString: +0.0;-0.0;0.0
 		displayFolder: Latest
+		lineageTag: 94e6c9f1-f71b-4413-8b17-f7897a2e1991
 
 	measure 'Industrial Production %' =
 			VAR LatestIndex = CALCULATE([Latest Value], Series[series_id] = "industrial_production_yoy")
@@ -91,6 +105,7 @@ table Indicators
 			    IF(NOT ISBLANK(LatestIndex), LatestIndex - 100)
 		formatString: +0.0;-0.0;0.0
 		displayFolder: Latest
+		lineageTag: f1c87f54-a62b-4d21-8d62-674f63ce309c
 
 	measure 'Retail Sales %' =
 			VAR LatestIndex = CALCULATE([Latest Value], Series[series_id] = "retail_sales_yoy")
@@ -98,10 +113,12 @@ table Indicators
 			    IF(NOT ISBLANK(LatestIndex), LatestIndex - 100)
 		formatString: +0.0;-0.0;0.0
 		displayFolder: Latest
+		lineageTag: 693250c5-a61c-430a-a1de-e08804816e4b
 
 	measure 'Consumer Confidence' = CALCULATE([Latest Value], Series[series_id] = "consumer_confidence")
 		formatString: +0.0;-0.0;0.0
 		displayFolder: Latest
+		lineageTag: 77dabca6-29b8-4347-8b7c-dcc1281697ea
 
 	measure 'Inflation (CPI, % y/y)' =
 			VAR MonthIndex = CALCULATE([Average Value], Series[series_id] = "cpi_yoy")
@@ -109,14 +126,17 @@ table Indicators
 			    IF(NOT ISBLANK(MonthIndex), MonthIndex - 100)
 		formatString: #,0.0
 		displayFolder: Time series
+		lineageTag: 54ba2901-4140-4d3c-9f31-6cc09e929e43
 
 	measure 'NBP reference rate (%)' = CALCULATE([Average Value], Series[series_id] = "nbp_reference_rate")
 		formatString: #,0.0
 		displayFolder: Time series
+		lineageTag: adbb33ba-ad1d-46ae-b627-f95641fac171
 
 	measure 'Unemployment rate (%)' = CALCULATE([Average Value], Series[series_id] = "unemployment_rate")
 		formatString: #,0.0
 		displayFolder: Time series
+		lineageTag: 328422e8-9991-4e04-9885-9ec6a9368182
 
 	measure 'Retail sales, real (% y/y)' =
 			VAR MonthIndex = CALCULATE([Average Value], Series[series_id] = "retail_sales_yoy")
@@ -124,26 +144,31 @@ table Indicators
 			    IF(NOT ISBLANK(MonthIndex), MonthIndex - 100)
 		formatString: #,0.0
 		displayFolder: Time series
+		lineageTag: b488c2a6-0ca5-4872-8180-628f1f5058e5
 
 	measure 'Consumer confidence (balance)' = CALCULATE([Average Value], Series[series_id] = "consumer_confidence")
 		formatString: #,0.0
 		displayFolder: Time series
+		lineageTag: ac1c846b-12d3-4edd-92e9-7135ef470326
 
 	column series_id
 		dataType: string
 		isHidden
+		lineageTag: 2b96e472-ef2a-4c0a-afe3-07915bfdca00
 		summarizeBy: none
 		sourceColumn: series_id
 
 	column period
 		dataType: string
+		lineageTag: c5f91d81-069b-442e-b5de-55d85a9aaf89
 		summarizeBy: none
 		sourceColumn: period
 
 	column date
 		dataType: dateTime
-		formatString: mmm yyyy
 		isHidden
+		formatString: mmm yyyy
+		lineageTag: b4acad77-5df5-422a-83ff-4fb788e4e56a
 		summarizeBy: none
 		sourceColumn: date
 
@@ -152,17 +177,19 @@ table Indicators
 	column value
 		dataType: double
 		formatString: #,0.0
+		lineageTag: e29008a8-ffdc-43e4-ba96-d40fd963a128
 		summarizeBy: none
 		sourceColumn: value
 
 	partition Indicators = m
 		mode: import
 		source =
-			let
-			    Source = Csv.Document(Web.Contents(BaseUrl & "data/indicators.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
-			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
-			    Typed = Table.TransformColumnTypes(Headers, {{"series_id", type text}, {"period", type text}, {"date", type date}, {"value", type number}}, "en-US")
-			in
-			    Typed
+				let
+				    Source = Csv.Document(Web.Contents(BaseUrl & "data/indicators.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"series_id", type text}, {"period", type text}, {"date", type date}, {"value", type number}}, "en-US")
+				in
+				    Typed
 
 	annotation PBI_ResultType = Table
+

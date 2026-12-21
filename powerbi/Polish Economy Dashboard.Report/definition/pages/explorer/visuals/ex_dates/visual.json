@@ -5,8 +5,8 @@
     "x": 1040,
     "y": 12,
     "z": 3000,
-    "width": 220,
     "height": 62,
+    "width": 220,
     "tabOrder": 3000
   },
   "visual": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "Date.Date",
-              "nativeQueryRef": "Date"
+              "nativeQueryRef": "Date",
+              "active": true
             }
           ]
         }

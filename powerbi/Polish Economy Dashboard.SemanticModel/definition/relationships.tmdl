@@ -9,3 +9,4 @@ relationship indicators_date
 relationship wages_date
 	fromColumn: 'Wages vs Prices'.date
 	toColumn: Date.Date
+

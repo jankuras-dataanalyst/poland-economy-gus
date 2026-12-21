@@ -5,8 +5,8 @@
     "x": 20,
     "y": 194,
     "z": 6000,
-    "width": 760,
     "height": 506,
+    "width": 760,
     "tabOrder": 6000
   },
   "visual": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "Date.Month Start",
-              "nativeQueryRef": "Month Start"
+              "nativeQueryRef": "Month Start",
+              "active": true
             }
           ]
         },

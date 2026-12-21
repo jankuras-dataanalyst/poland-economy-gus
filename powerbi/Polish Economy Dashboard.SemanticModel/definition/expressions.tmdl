@@ -1,3 +1,5 @@
 expression BaseUrl = "https://raw.githubusercontent.com/jankuras-dataanalyst/poland-economy-gus/main/" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 79cca13c-2f7e-4c55-960c-66ac41d83a95
 
 	annotation PBI_ResultType = Text
+

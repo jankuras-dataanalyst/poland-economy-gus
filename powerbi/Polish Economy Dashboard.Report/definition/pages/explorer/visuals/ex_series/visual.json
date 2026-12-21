@@ -5,8 +5,8 @@
     "x": 780,
     "y": 12,
     "z": 2000,
-    "width": 250,
     "height": 62,
+    "width": 250,
     "tabOrder": 2000
   },
   "visual": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "Series.name",
-              "nativeQueryRef": "name"
+              "nativeQueryRef": "name",
+              "active": true
             }
           ]
         }

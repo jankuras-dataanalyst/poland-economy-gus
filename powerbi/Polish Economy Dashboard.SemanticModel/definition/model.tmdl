@@ -6,9 +6,17 @@ model Model
 		legacyRedirects
 		returnErrorValuesAsNull
 
-	annotation __PBI_TimeIntelligenceEnabled = 0
+annotation __PBI_TimeIntelligenceEnabled = 0
 
-	annotation PBI_QueryOrder = ["BaseUrl","Series","Indicators","Wages vs Prices","Retail Categories","Date"]
+annotation PBI_QueryOrder = ["BaseUrl","Series","Indicators","Wages vs Prices","Retail Categories","Date"]
 
-	annotation PBIDesktopVersion = 2.161.851.0
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Date
+ref table Indicators
+ref table 'Retail Categories'
+ref table Series
+ref table 'Wages vs Prices'
+
+ref cultureInfo en-US
 

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Polish Economy Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "99ecc6c7-e736-4c43-8a60-34d792b47c40"
+  }
+}
