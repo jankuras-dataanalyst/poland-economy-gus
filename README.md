@@ -16,11 +16,11 @@ automatically.
 |---|---|
 | Inflation | Peaked at **18.4% in February 2023**, after **28 months of deflation** in 2014–2016 |
 | Interest rates | The NBP raised its reference rate from **0.1% to 6.75% in one year** (Oct 2021 → Sep 2022) |
-| Wages | The average wage is **2.6× higher** than in 2010 (2025 vs 2010), but only **+52% in real terms** |
+| Wages | The average wage in 2025 was **2.6 times as high as** in 2010, but only **+52% in real terms** |
 | Wages vs inflation | Real wages **fell for 10 months in a row** (Aug 2022 – May 2023, worst −5.2% in Dec 2022); purchasing power of 2021 came back only in 2024 |
 | Labour market | Unemployment fell from **14.4% (2013)** to a record **4.9% (June 2024)**; now slowly rising again |
 | Retail | Over the last 12 months the fastest real growth was in **furniture and electronics (+10.6%)**; food is flat (+0.5%) |
-| GDP | The only negative quarter was **Q2 2020 (−7.7%, COVID)**; average growth before 2020 was 3.8% |
+| GDP | The deepest fall was **Q2 2020 (−7.7%, COVID)**; only 7 of 66 quarters were below zero and average growth before 2020 was 3.8% |
 | Energy | Hard coal production fell **44%** since 2010 (76.6 → 43.0 million tonnes) |
 
 Details and charts: [`notebooks/economy_analysis.ipynb`](notebooks/economy_analysis.ipynb).
@@ -49,7 +49,7 @@ GUS website ──> 3 Excel files ──> update_data.py (pandas) ──> data/i
 
 ## Choosing the tables
 
-The bulletin has 63 tables. I compared the structure of the same tables across bulletins from 2024 to 2026 and
+The bulletin has 63 tables. I compared the structure of the same tables across bulletins from 2025 and 2026 and
 picked the ones that did **not** change:
 
 - Tables 1, 54 and 61 have the same columns and headers in all the bulletins I checked
@@ -98,6 +98,7 @@ python update_data.py --force
 ```
 update_data.py        the whole pipeline (download, reshape, check, SQL, export)
 series.csv            the 49 series: where they are in the Excel files and what they mean
+requirements.txt      exact versions of the libraries used by the automatic run
 sql/                  SQL reports (DuckDB)
 data/indicators.csv   the clean dataset (long format)
 data/reports/         results of the SQL reports
@@ -110,8 +111,11 @@ Source: [GUS, Statistical Bulletin](https://stat.gov.pl/obszary-tematyczne/inne-
 
 ## License
 
-Code: [MIT License](LICENSE), © 2026 Jan Kuraś.
+Code (Python, SQL, notebooks and the Power BI project): [MIT License](LICENSE), © 2026 Jan Kuraś.
 
-Data in `data/` comes from the Statistical Bulletin of Statistics Poland. Source: GUS. GUS data may be reused with attribution to the source.
+Data in `data/` is not covered by the MIT License. Source: Statistics Poland (GUS), Statistical Bulletin. The number of the bulletin, its address
+and the time of the download are in [`data/metadata.json`](data/metadata.json). The data was processed: the Excel tables were reshaped, and the reports
+in `data/reports/` are my own calculations. GUS is not responsible for the results of this processing. If you use the data, follow the
+[GUS rules for reuse](https://bip.stat.gov.pl/kontakt/ponowne-wykorzystywanie-informacji-sektora-publicznego/) (in Polish): name the source and the dates, and say that the data was processed.
 
-This is portfolio work, not financial or investment advice.
+This is portfolio work, not financial or investment advice. It is not connected with or endorsed by GUS.
