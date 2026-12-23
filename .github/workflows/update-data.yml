@@ -31,7 +31,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install libraries
-        run: pip install --only-binary :all: -r requirements.txt
+        run: "pip install --only-binary :all: -r requirements.txt"
 
       - name: Download and process the newest bulletin
         run: python update_data.py
