@@ -3,10 +3,10 @@
   "name": "ex_unit",
   "position": {
     "x": 962,
-    "y": 88,
+    "y": 100,
     "z": 7000,
     "width": 298,
-    "height": 90,
+    "height": 88,
     "tabOrder": 7000
   },
   "visual": {
@@ -17,17 +17,17 @@
           "projections": [
             {
               "field": {
-                "Column": {
+                "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Series"
+                      "Entity": "Indicators"
                     }
                   },
-                  "Property": "unit"
+                  "Property": "Selected Unit"
                 }
               },
-              "queryRef": "Series.unit",
-              "nativeQueryRef": "unit"
+              "queryRef": "Indicators.Selected Unit",
+              "nativeQueryRef": "Selected Unit"
             }
           ]
         }

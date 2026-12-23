@@ -3,10 +3,10 @@
   "name": "rt_header",
   "position": {
     "x": 20,
-    "y": 10,
+    "y": 6,
     "z": 0,
     "width": 1000,
-    "height": 62,
+    "height": 80,
     "tabOrder": 0
   },
   "visual": {

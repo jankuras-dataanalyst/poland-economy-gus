@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "ex_dates",
   "position": {
-    "x": 1040,
-    "y": 12,
+    "x": 1000,
+    "y": 8,
     "z": 3000,
-    "height": 62,
-    "width": 220,
+    "height": 80,
+    "width": 260,
     "tabOrder": 3000
   },
   "visual": {

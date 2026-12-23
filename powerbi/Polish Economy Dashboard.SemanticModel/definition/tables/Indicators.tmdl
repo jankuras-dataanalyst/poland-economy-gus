@@ -12,6 +12,11 @@ table Indicators
 		displayFolder: Explorer
 		lineageTag: 2f37a8fc-cf21-4e6e-b80c-0e4ca4ad8a97
 
+	/// Unit of the chosen indicator, shown on a card.
+	measure 'Selected Unit' = SELECTEDVALUE(Series[unit])
+		displayFolder: Explorer
+		lineageTag: a9383916-f219-43fc-afb2-52b3cdb79cb2
+
 	/// Value in the newest month (or quarter) of the selected period.
 	measure 'Latest Value' =
 			VAR NewestMonth = [Last Date]

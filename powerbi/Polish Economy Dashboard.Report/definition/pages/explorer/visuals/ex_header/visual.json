@@ -3,10 +3,10 @@
   "name": "ex_header",
   "position": {
     "x": 20,
-    "y": 10,
+    "y": 8,
     "z": 0,
     "width": 520,
-    "height": 62,
+    "height": 80,
     "tabOrder": 0
   },
   "visual": {

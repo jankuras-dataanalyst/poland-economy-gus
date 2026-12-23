@@ -3,10 +3,10 @@
   "name": "ex_kpi_1",
   "position": {
     "x": 334,
-    "y": 88,
+    "y": 100,
     "z": 5000,
     "width": 298,
-    "height": 90,
+    "height": 88,
     "tabOrder": 5000
   },
   "visual": {
