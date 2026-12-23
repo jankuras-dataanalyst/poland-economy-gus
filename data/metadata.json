@@ -1,10 +1,10 @@
 {
-  "bulletin": "2026-10",
-  "bulletin_url": "https://stat.gov.pl/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html",
-  "updated_at_utc": "2026-12-20T23:25:58Z",
+  "bulletin": "2026-11",
+  "bulletin_url": "https://stat.gov.pl/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-112026,4,180.html",
+  "updated_at_utc": "2026-12-23T22:24:53Z",
   "series": 49,
-  "rows": 9340,
+  "rows": 9389,
   "first_period": "2010-01",
-  "last_period": "2026-11",
-  "values_revised": 0
+  "last_period": "2026-12",
+  "values_revised": 35
 }

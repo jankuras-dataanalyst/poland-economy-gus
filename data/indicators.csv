@@ -201,6 +201,7 @@ construction_yoy,2026 M07,2026-07-01,97.7
 construction_yoy,2026 M08,2026-08-01,106.6
 construction_yoy,2026 M09,2026-09-01,91.0
 construction_yoy,2026 M10,2026-10-01,90.7
+construction_yoy,2026 M11,2026-11-01,97.3
 consumer_confidence,2010 M01,2010-01-01,-18.4
 consumer_confidence,2010 M02,2010-02-01,-15.7
 consumer_confidence,2010 M03,2010-03-01,-17.3
@@ -404,6 +405,7 @@ consumer_confidence,2026 M08,2026-08-01,-11.3
 consumer_confidence,2026 M09,2026-09-01,-10.8
 consumer_confidence,2026 M10,2026-10-01,-14.0
 consumer_confidence,2026 M11,2026-11-01,-14.2
+consumer_confidence,2026 M12,2026-12-01,-11.7
 consumer_confidence_leading,2010 M01,2010-01-01,-27.2
 consumer_confidence_leading,2010 M02,2010-02-01,-24.7
 consumer_confidence_leading,2010 M03,2010-03-01,-23.4
@@ -607,6 +609,7 @@ consumer_confidence_leading,2026 M08,2026-08-01,-7.6
 consumer_confidence_leading,2026 M09,2026-09-01,-7.9
 consumer_confidence_leading,2026 M10,2026-10-01,-10.6
 consumer_confidence_leading,2026 M11,2026-11-01,-10.4
+consumer_confidence_leading,2026 M12,2026-12-01,-8.4
 cpi_mom,2010 M01,2010-01-01,100.6
 cpi_mom,2010 M02,2010-02-01,100.2
 cpi_mom,2010 M03,2010-03-01,100.3
@@ -809,6 +812,7 @@ cpi_mom,2026 M07,2026-07-01,100.8
 cpi_mom,2026 M08,2026-08-01,100.3
 cpi_mom,2026 M09,2026-09-01,100.7
 cpi_mom,2026 M10,2026-10-01,99.6
+cpi_mom,2026 M11,2026-11-01,99.8
 cpi_yoy,2010 M01,2010-01-01,103.5
 cpi_yoy,2010 M02,2010-02-01,102.9
 cpi_yoy,2010 M03,2010-03-01,102.6
@@ -1011,6 +1015,7 @@ cpi_yoy,2026 M07,2026-07-01,103.0
 cpi_yoy,2026 M08,2026-08-01,103.4
 cpi_yoy,2026 M09,2026-09-01,104.1
 cpi_yoy,2026 M10,2026-10-01,103.5
+cpi_yoy,2026 M11,2026-11-01,103.1
 dwellings_completed,2010 M01,2010-01-01,12791.0
 dwellings_completed,2010 M02,2010-02-01,9864.0
 dwellings_completed,2010 M03,2010-03-01,11392.0
@@ -1209,10 +1214,11 @@ dwellings_completed,2026 M03,2026-03-01,15661.0
 dwellings_completed,2026 M04,2026-04-01,15592.0
 dwellings_completed,2026 M05,2026-05-01,14991.0
 dwellings_completed,2026 M06,2026-06-01,18710.0
-dwellings_completed,2026 M07,2026-07-01,19250.0
-dwellings_completed,2026 M08,2026-08-01,18145.0
-dwellings_completed,2026 M09,2026-09-01,16999.0
+dwellings_completed,2026 M07,2026-07-01,19561.0
+dwellings_completed,2026 M08,2026-08-01,18704.0
+dwellings_completed,2026 M09,2026-09-01,16516.0
 dwellings_completed,2026 M10,2026-10-01,20042.0
+dwellings_completed,2026 M11,2026-11-01,22456.0
 electricity,2010 M01,2010-01-01,14938.0
 electricity,2010 M02,2010-02-01,13294.0
 electricity,2010 M03,2010-03-01,13847.0
@@ -1414,7 +1420,8 @@ electricity,2026 M06,2026-06-01,14232.0
 electricity,2026 M07,2026-07-01,14466.0
 electricity,2026 M08,2026-08-01,14716.0
 electricity,2026 M09,2026-09-01,14472.0
-electricity,2026 M10,2026-10-01,14556.0
+electricity,2026 M10,2026-10-01,15819.0
+electricity,2026 M11,2026-11-01,15708.0
 employment,2010 M01,2010-01-01,5301.0
 employment,2010 M02,2010-02-01,5293.0
 employment,2010 M03,2010-03-01,5294.0
@@ -1617,6 +1624,7 @@ employment,2026 M07,2026-07-01,6379.0
 employment,2026 M08,2026-08-01,6368.0
 employment,2026 M09,2026-09-01,6360.0
 employment,2026 M10,2026-10-01,6363.0
+employment,2026 M11,2026-11-01,6372.0
 employment_yoy,2010 M01,2010-01-01,98.6
 employment_yoy,2010 M02,2010-02-01,98.9
 employment_yoy,2010 M03,2010-03-01,99.4
@@ -1819,6 +1827,7 @@ employment_yoy,2026 M07,2026-07-01,99.2
 employment_yoy,2026 M08,2026-08-01,99.2
 employment_yoy,2026 M09,2026-09-01,99.2
 employment_yoy,2026 M10,2026-10-01,99.3
+employment_yoy,2026 M11,2026-11-01,99.3
 eur_pln,2010 M01,2010-01-01,407.2
 eur_pln,2010 M02,2010-02-01,401.55
 eur_pln,2010 M03,2010-03-01,389.19
@@ -2021,6 +2030,7 @@ eur_pln,2026 M07,2026-07-01,431.98
 eur_pln,2026 M08,2026-08-01,431.17
 eur_pln,2026 M09,2026-09-01,434.46
 eur_pln,2026 M10,2026-10-01,438.09
+eur_pln,2026 M11,2026-11-01,442.51
 exports,2010 M01,2010-01-01,34236.9
 exports,2010 M02,2010-02-01,36286.1
 exports,2010 M03,2010-03-01,40612.0
@@ -2213,15 +2223,16 @@ exports,2025 M09,2025-09-01,137847.8
 exports,2025 M10,2025-10-01,146810.4
 exports,2025 M11,2025-11-01,134547.3
 exports,2025 M12,2025-12-01,122568.1
-exports,2026 M01,2026-01-01,124709.6
-exports,2026 M02,2026-02-01,129620.8
-exports,2026 M03,2026-03-01,149509.9
-exports,2026 M04,2026-04-01,139561.1
-exports,2026 M05,2026-05-01,136552.4
-exports,2026 M06,2026-06-01,145900.5
-exports,2026 M07,2026-07-01,145682.2
-exports,2026 M08,2026-08-01,129510.1
-exports,2026 M09,2026-09-01,147062.5
+exports,2026 M01,2026-01-01,124862.1
+exports,2026 M02,2026-02-01,129761.5
+exports,2026 M03,2026-03-01,148824.3
+exports,2026 M04,2026-04-01,139896.5
+exports,2026 M05,2026-05-01,136955.7
+exports,2026 M06,2026-06-01,146072.1
+exports,2026 M07,2026-07-01,146083.6
+exports,2026 M08,2026-08-01,130916.8
+exports,2026 M09,2026-09-01,155988.3
+exports,2026 M10,2026-10-01,160685.1
 gdp_qoq_sa,2010 Q1,2010-01-01,99.7
 gdp_qoq_sa,2010 Q2,2010-04-01,101.5
 gdp_qoq_sa,2010 Q3,2010-07-01,101.2
@@ -2288,6 +2299,7 @@ gdp_qoq_sa,2025 Q3,2025-07-01,101.2
 gdp_qoq_sa,2025 Q4,2025-10-01,101.1
 gdp_qoq_sa,2026 Q1,2026-01-01,100.6
 gdp_qoq_sa,2026 Q2,2026-04-01,101.1
+gdp_qoq_sa,2026 Q3,2026-07-01,100.8
 gdp_yoy,2010 Q1,2010-01-01,101.5
 gdp_yoy,2010 Q2,2010-04-01,103.2
 gdp_yoy,2010 Q3,2010-07-01,103.7
@@ -2354,6 +2366,7 @@ gdp_yoy,2025 Q3,2025-07-01,104.0
 gdp_yoy,2025 Q4,2025-10-01,104.3
 gdp_yoy,2026 Q1,2026-01-01,103.7
 gdp_yoy,2026 Q2,2026-04-01,104.1
+gdp_yoy,2026 Q3,2026-07-01,103.5
 hard_coal,2010 M01,2010-01-01,6409.0
 hard_coal,2010 M02,2010-02-01,6269.0
 hard_coal,2010 M03,2010-03-01,7185.0
@@ -2556,6 +2569,7 @@ hard_coal,2026 M07,2026-07-01,3434.0
 hard_coal,2026 M08,2026-08-01,3225.0
 hard_coal,2026 M09,2026-09-01,3417.0
 hard_coal,2026 M10,2026-10-01,3620.0
+hard_coal,2026 M11,2026-11-01,3279.0
 household_consumption_yoy,2010 Q1,2010-01-01,103.4
 household_consumption_yoy,2010 Q2,2010-04-01,104.3
 household_consumption_yoy,2010 Q3,2010-07-01,104.0
@@ -2622,6 +2636,7 @@ household_consumption_yoy,2025 Q3,2025-07-01,103.6
 household_consumption_yoy,2025 Q4,2025-10-01,104.9
 household_consumption_yoy,2026 Q1,2026-01-01,103.3
 household_consumption_yoy,2026 Q2,2026-04-01,102.8
+household_consumption_yoy,2026 Q3,2026-07-01,102.7
 imports,2010 M01,2010-01-01,36572.4
 imports,2010 M02,2010-02-01,39626.3
 imports,2010 M03,2010-03-01,45147.3
@@ -2814,15 +2829,16 @@ imports,2025 M09,2025-09-01,139414.1
 imports,2025 M10,2025-10-01,146088.0
 imports,2025 M11,2025-11-01,135259.5
 imports,2025 M12,2025-12-01,131474.0
-imports,2026 M01,2026-01-01,122821.2
-imports,2026 M02,2026-02-01,130966.1
-imports,2026 M03,2026-03-01,149290.1
-imports,2026 M04,2026-04-01,145519.7
-imports,2026 M05,2026-05-01,140327.4
-imports,2026 M06,2026-06-01,149435.7
-imports,2026 M07,2026-07-01,152074.0
-imports,2026 M08,2026-08-01,139511.5
-imports,2026 M09,2026-09-01,155586.3
+imports,2026 M01,2026-01-01,122735.7
+imports,2026 M02,2026-02-01,131164.8
+imports,2026 M03,2026-03-01,149591.2
+imports,2026 M04,2026-04-01,145275.7
+imports,2026 M05,2026-05-01,140351.4
+imports,2026 M06,2026-06-01,150111.9
+imports,2026 M07,2026-07-01,152959.7
+imports,2026 M08,2026-08-01,140606.6
+imports,2026 M09,2026-09-01,158504.5
+imports,2026 M10,2026-10-01,166326.1
 industrial_orders_yoy,2010 M01,2010-01-01,106.2
 industrial_orders_yoy,2010 M02,2010-02-01,111.4
 industrial_orders_yoy,2010 M03,2010-03-01,123.6
@@ -3025,6 +3041,7 @@ industrial_orders_yoy,2026 M07,2026-07-01,110.6
 industrial_orders_yoy,2026 M08,2026-08-01,104.2
 industrial_orders_yoy,2026 M09,2026-09-01,109.3
 industrial_orders_yoy,2026 M10,2026-10-01,114.1
+industrial_orders_yoy,2026 M11,2026-11-01,95.4
 industrial_production_sa,2010 M01,2010-01-01,58.6
 industrial_production_sa,2010 M02,2010-02-01,58.3
 industrial_production_sa,2010 M03,2010-03-01,59.7
@@ -3226,7 +3243,8 @@ industrial_production_sa,2026 M06,2026-06-01,116.2
 industrial_production_sa,2026 M07,2026-07-01,116.2
 industrial_production_sa,2026 M08,2026-08-01,115.5
 industrial_production_sa,2026 M09,2026-09-01,118.4
-industrial_production_sa,2026 M10,2026-10-01,116.1
+industrial_production_sa,2026 M10,2026-10-01,116.2
+industrial_production_sa,2026 M11,2026-11-01,118.6
 industrial_production_yoy,2010 M01,2010-01-01,108.5
 industrial_production_yoy,2010 M02,2010-02-01,109.2
 industrial_production_yoy,2010 M03,2010-03-01,112.5
@@ -3428,7 +3446,8 @@ industrial_production_yoy,2026 M06,2026-06-01,107.4
 industrial_production_yoy,2026 M07,2026-07-01,104.8
 industrial_production_yoy,2026 M08,2026-08-01,104.0
 industrial_production_yoy,2026 M09,2026-09-01,103.9
-industrial_production_yoy,2026 M10,2026-10-01,100.1
+industrial_production_yoy,2026 M10,2026-10-01,99.9
+industrial_production_yoy,2026 M11,2026-11-01,109.0
 investment_yoy,2010 Q1,2010-01-01,81.3
 investment_yoy,2010 Q2,2010-04-01,97.9
 investment_yoy,2010 Q3,2010-07-01,94.5
@@ -3495,6 +3514,7 @@ investment_yoy,2025 Q3,2025-07-01,107.4
 investment_yoy,2025 Q4,2025-10-01,107.0
 investment_yoy,2026 Q1,2026-01-01,103.1
 investment_yoy,2026 Q2,2026-04-01,108.5
+investment_yoy,2026 Q3,2026-07-01,108.3
 manufacturing_yoy,2010 M01,2010-01-01,110.1
 manufacturing_yoy,2010 M02,2010-02-01,110.8
 manufacturing_yoy,2010 M03,2010-03-01,113.9
@@ -3696,7 +3716,8 @@ manufacturing_yoy,2026 M06,2026-06-01,106.2
 manufacturing_yoy,2026 M07,2026-07-01,104.2
 manufacturing_yoy,2026 M08,2026-08-01,103.1
 manufacturing_yoy,2026 M09,2026-09-01,103.3
-manufacturing_yoy,2026 M10,2026-10-01,99.6
+manufacturing_yoy,2026 M10,2026-10-01,99.3
+manufacturing_yoy,2026 M11,2026-11-01,108.9
 money_supply_m3,2010 M01,2010-01-01,711.0
 money_supply_m3,2010 M02,2010-02-01,715.6
 money_supply_m3,2010 M03,2010-03-01,721.5
@@ -3898,6 +3919,7 @@ money_supply_m3,2026 M06,2026-06-01,2890.8
 money_supply_m3,2026 M07,2026-07-01,2900.5
 money_supply_m3,2026 M08,2026-08-01,2923.7
 money_supply_m3,2026 M09,2026-09-01,2973.1
+money_supply_m3,2026 M10,2026-10-01,2993.1
 nbp_reference_rate,2010 M01,2010-01-01,3.5
 nbp_reference_rate,2010 M02,2010-02-01,3.5
 nbp_reference_rate,2010 M03,2010-03-01,3.5
@@ -4100,6 +4122,7 @@ nbp_reference_rate,2026 M07,2026-07-01,3.75
 nbp_reference_rate,2026 M08,2026-08-01,3.75
 nbp_reference_rate,2026 M09,2026-09-01,3.75
 nbp_reference_rate,2026 M10,2026-10-01,3.75
+nbp_reference_rate,2026 M11,2026-11-01,3.75
 pension,2010 M01,2010-01-01,1566.32
 pension,2010 M02,2010-02-01,1571.05
 pension,2010 M03,2010-03-01,1648.55
@@ -4302,6 +4325,7 @@ pension,2026 M07,2026-07-01,4479.74
 pension,2026 M08,2026-08-01,4517.15
 pension,2026 M09,2026-09-01,4517.89
 pension,2026 M10,2026-10-01,4510.15
+pension,2026 M11,2026-11-01,4507.92
 population,2011 M06,2011-06-01,38526.0
 population,2011 M07,2011-07-01,38532.0
 population,2011 M08,2011-08-01,38537.0
@@ -4486,6 +4510,7 @@ population,2026 M06,2026-06-01,37243.0
 population,2026 M07,2026-07-01,37232.0
 population,2026 M08,2026-08-01,37221.0
 population,2026 M09,2026-09-01,37212.0
+population,2026 M10,2026-10-01,37200.0
 ppi_yoy,2010 M01,2010-01-01,100.2
 ppi_yoy,2010 M02,2010-02-01,97.6
 ppi_yoy,2010 M03,2010-03-01,97.4
@@ -4687,7 +4712,8 @@ ppi_yoy,2026 M06,2026-06-01,101.9
 ppi_yoy,2026 M07,2026-07-01,103.1
 ppi_yoy,2026 M08,2026-08-01,104.8
 ppi_yoy,2026 M09,2026-09-01,107.1
-ppi_yoy,2026 M10,2026-10-01,108.0
+ppi_yoy,2026 M10,2026-10-01,108.3
+ppi_yoy,2026 M11,2026-11-01,107.8
 real_pension_yoy,2010 M01,2010-01-01,104.1
 real_pension_yoy,2010 M02,2010-02-01,104.8
 real_pension_yoy,2010 M03,2010-03-01,103.9
@@ -4890,6 +4916,7 @@ real_pension_yoy,2026 M07,2026-07-01,103.3
 real_pension_yoy,2026 M08,2026-08-01,103.4
 real_pension_yoy,2026 M09,2026-09-01,102.5
 real_pension_yoy,2026 M10,2026-10-01,102.9
+real_pension_yoy,2026 M11,2026-11-01,103.3
 real_wage_yoy,2010 M01,2010-01-01,97.0
 real_wage_yoy,2010 M02,2010-02-01,99.9
 real_wage_yoy,2010 M03,2010-03-01,102.1
@@ -5092,6 +5119,7 @@ real_wage_yoy,2026 M07,2026-07-01,103.6
 real_wage_yoy,2026 M08,2026-08-01,102.0
 real_wage_yoy,2026 M09,2026-09-01,101.6
 real_wage_yoy,2026 M10,2026-10-01,102.4
+real_wage_yoy,2026 M11,2026-11-01,102.5
 retail_books_real_yoy,2010 M01,2010-01-01,100.4
 retail_books_real_yoy,2010 M02,2010-02-01,96.3
 retail_books_real_yoy,2010 M03,2010-03-01,93.6
@@ -5294,6 +5322,7 @@ retail_books_real_yoy,2026 M07,2026-07-01,98.8
 retail_books_real_yoy,2026 M08,2026-08-01,102.7
 retail_books_real_yoy,2026 M09,2026-09-01,101.3
 retail_books_real_yoy,2026 M10,2026-10-01,95.2
+retail_books_real_yoy,2026 M11,2026-11-01,97.8
 retail_cars_real_yoy,2010 M01,2010-01-01,94.9
 retail_cars_real_yoy,2010 M02,2010-02-01,85.3
 retail_cars_real_yoy,2010 M03,2010-03-01,101.6
@@ -5496,6 +5525,7 @@ retail_cars_real_yoy,2026 M07,2026-07-01,108.1
 retail_cars_real_yoy,2026 M08,2026-08-01,111.7
 retail_cars_real_yoy,2026 M09,2026-09-01,113.1
 retail_cars_real_yoy,2026 M10,2026-10-01,101.1
+retail_cars_real_yoy,2026 M11,2026-11-01,102.9
 retail_clothing_real_yoy,2010 M01,2010-01-01,111.7
 retail_clothing_real_yoy,2010 M02,2010-02-01,119.3
 retail_clothing_real_yoy,2010 M03,2010-03-01,121.8
@@ -5698,6 +5728,7 @@ retail_clothing_real_yoy,2026 M07,2026-07-01,98.3
 retail_clothing_real_yoy,2026 M08,2026-08-01,97.3
 retail_clothing_real_yoy,2026 M09,2026-09-01,97.0
 retail_clothing_real_yoy,2026 M10,2026-10-01,104.0
+retail_clothing_real_yoy,2026 M11,2026-11-01,101.3
 retail_food_real_yoy,2010 M01,2010-01-01,93.1
 retail_food_real_yoy,2010 M02,2010-02-01,91.7
 retail_food_real_yoy,2010 M03,2010-03-01,104.4
@@ -5900,6 +5931,7 @@ retail_food_real_yoy,2026 M07,2026-07-01,101.5
 retail_food_real_yoy,2026 M08,2026-08-01,101.0
 retail_food_real_yoy,2026 M09,2026-09-01,101.4
 retail_food_real_yoy,2026 M10,2026-10-01,101.5
+retail_food_real_yoy,2026 M11,2026-11-01,103.1
 retail_fuels_real_yoy,2010 M01,2010-01-01,105.6
 retail_fuels_real_yoy,2010 M02,2010-02-01,105.9
 retail_fuels_real_yoy,2010 M03,2010-03-01,108.4
@@ -6102,6 +6134,7 @@ retail_fuels_real_yoy,2026 M07,2026-07-01,99.8
 retail_fuels_real_yoy,2026 M08,2026-08-01,101.1
 retail_fuels_real_yoy,2026 M09,2026-09-01,90.2
 retail_fuels_real_yoy,2026 M10,2026-10-01,101.6
+retail_fuels_real_yoy,2026 M11,2026-11-01,102.7
 retail_furniture_real_yoy,2010 M01,2010-01-01,94.2
 retail_furniture_real_yoy,2010 M02,2010-02-01,84.2
 retail_furniture_real_yoy,2010 M03,2010-03-01,117.5
@@ -6304,6 +6337,7 @@ retail_furniture_real_yoy,2026 M07,2026-07-01,108.8
 retail_furniture_real_yoy,2026 M08,2026-08-01,110.6
 retail_furniture_real_yoy,2026 M09,2026-09-01,110.7
 retail_furniture_real_yoy,2026 M10,2026-10-01,114.9
+retail_furniture_real_yoy,2026 M11,2026-11-01,111.7
 retail_other_real_yoy,2010 M01,2010-01-01,92.3
 retail_other_real_yoy,2010 M02,2010-02-01,95.1
 retail_other_real_yoy,2010 M03,2010-03-01,95.0
@@ -6506,6 +6540,7 @@ retail_other_real_yoy,2026 M07,2026-07-01,109.2
 retail_other_real_yoy,2026 M08,2026-08-01,111.1
 retail_other_real_yoy,2026 M09,2026-09-01,115.7
 retail_other_real_yoy,2026 M10,2026-10-01,111.9
+retail_other_real_yoy,2026 M11,2026-11-01,114.4
 retail_pharma_real_yoy,2010 M01,2010-01-01,115.2
 retail_pharma_real_yoy,2010 M02,2010-02-01,112.9
 retail_pharma_real_yoy,2010 M03,2010-03-01,119.4
@@ -6708,6 +6743,7 @@ retail_pharma_real_yoy,2026 M07,2026-07-01,110.8
 retail_pharma_real_yoy,2026 M08,2026-08-01,106.2
 retail_pharma_real_yoy,2026 M09,2026-09-01,108.5
 retail_pharma_real_yoy,2026 M10,2026-10-01,106.4
+retail_pharma_real_yoy,2026 M11,2026-11-01,108.6
 retail_sales_yoy,2010 M01,2010-01-01,98.8
 retail_sales_yoy,2010 M02,2010-02-01,97.2
 retail_sales_yoy,2010 M03,2010-03-01,105.9
@@ -6910,6 +6946,7 @@ retail_sales_yoy,2026 M07,2026-07-01,103.9
 retail_sales_yoy,2026 M08,2026-08-01,103.8
 retail_sales_yoy,2026 M09,2026-09-01,103.3
 retail_sales_yoy,2026 M10,2026-10-01,103.5
+retail_sales_yoy,2026 M11,2026-11-01,105.4
 retail_total_real_yoy,2010 M01,2010-01-01,98.8
 retail_total_real_yoy,2010 M02,2010-02-01,97.2
 retail_total_real_yoy,2010 M03,2010-03-01,105.9
@@ -7112,6 +7149,7 @@ retail_total_real_yoy,2026 M07,2026-07-01,103.9
 retail_total_real_yoy,2026 M08,2026-08-01,103.8
 retail_total_real_yoy,2026 M09,2026-09-01,103.3
 retail_total_real_yoy,2026 M10,2026-10-01,103.5
+retail_total_real_yoy,2026 M11,2026-11-01,105.4
 sentiment_big_purchases,2010 M01,2010-01-01,-39.2
 sentiment_big_purchases,2010 M02,2010-02-01,-35.1
 sentiment_big_purchases,2010 M03,2010-03-01,-35.6
@@ -7315,6 +7353,7 @@ sentiment_big_purchases,2026 M08,2026-08-01,-27.7
 sentiment_big_purchases,2026 M09,2026-09-01,-26.3
 sentiment_big_purchases,2026 M10,2026-10-01,-24.9
 sentiment_big_purchases,2026 M11,2026-11-01,-28.2
+sentiment_big_purchases,2026 M12,2026-12-01,-28.1
 sentiment_economy,2010 M01,2010-01-01,-19.4
 sentiment_economy,2010 M02,2010-02-01,-14.0
 sentiment_economy,2010 M03,2010-03-01,-14.6
@@ -7518,6 +7557,7 @@ sentiment_economy,2026 M08,2026-08-01,-19.3
 sentiment_economy,2026 M09,2026-09-01,-17.7
 sentiment_economy,2026 M10,2026-10-01,-25.3
 sentiment_economy,2026 M11,2026-11-01,-25.3
+sentiment_economy,2026 M12,2026-12-01,-18.4
 sentiment_household_finances,2010 M01,2010-01-01,-7.4
 sentiment_household_finances,2010 M02,2010-02-01,-7.2
 sentiment_household_finances,2010 M03,2010-03-01,-6.5
@@ -7721,6 +7761,7 @@ sentiment_household_finances,2026 M08,2026-08-01,-3.1
 sentiment_household_finances,2026 M09,2026-09-01,-4.7
 sentiment_household_finances,2026 M10,2026-10-01,-5.2
 sentiment_household_finances,2026 M11,2026-11-01,-5.1
+sentiment_household_finances,2026 M12,2026-12-01,-5.4
 sentiment_prices,2010 M01,2010-01-01,41.2
 sentiment_prices,2010 M02,2010-02-01,33.4
 sentiment_prices,2010 M03,2010-03-01,32.6
@@ -7924,6 +7965,7 @@ sentiment_prices,2026 M08,2026-08-01,22.9
 sentiment_prices,2026 M09,2026-09-01,27.2
 sentiment_prices,2026 M10,2026-10-01,26.3
 sentiment_prices,2026 M11,2026-11-01,25.0
+sentiment_prices,2026 M12,2026-12-01,23.0
 sentiment_saving,2010 M01,2010-01-01,-35.0
 sentiment_saving,2010 M02,2010-02-01,-36.8
 sentiment_saving,2010 M03,2010-03-01,-32.4
@@ -8127,6 +8169,7 @@ sentiment_saving,2026 M08,2026-08-01,14.1
 sentiment_saving,2026 M09,2026-09-01,14.2
 sentiment_saving,2026 M10,2026-10-01,13.5
 sentiment_saving,2026 M11,2026-11-01,12.1
+sentiment_saving,2026 M12,2026-12-01,14.9
 sentiment_unemployment,2010 M01,2010-01-01,-46.5
 sentiment_unemployment,2010 M02,2010-02-01,-40.5
 sentiment_unemployment,2010 M03,2010-03-01,-39.5
@@ -8330,6 +8373,7 @@ sentiment_unemployment,2026 M08,2026-08-01,-22.2
 sentiment_unemployment,2026 M09,2026-09-01,-23.5
 sentiment_unemployment,2026 M10,2026-10-01,-25.4
 sentiment_unemployment,2026 M11,2026-11-01,-23.5
+sentiment_unemployment,2026 M12,2026-12-01,-24.8
 trade_balance,2010 M01,2010-01-01,-2335.5
 trade_balance,2010 M02,2010-02-01,-3340.2
 trade_balance,2010 M03,2010-03-01,-4535.3
@@ -8522,15 +8566,16 @@ trade_balance,2025 M09,2025-09-01,-1566.3
 trade_balance,2025 M10,2025-10-01,722.4
 trade_balance,2025 M11,2025-11-01,-712.1
 trade_balance,2025 M12,2025-12-01,-8905.9
-trade_balance,2026 M01,2026-01-01,1888.4
-trade_balance,2026 M02,2026-02-01,-1345.3
-trade_balance,2026 M03,2026-03-01,219.8
-trade_balance,2026 M04,2026-04-01,-5958.7
-trade_balance,2026 M05,2026-05-01,-3775.1
-trade_balance,2026 M06,2026-06-01,-3535.2
-trade_balance,2026 M07,2026-07-01,-6391.8
-trade_balance,2026 M08,2026-08-01,-10001.4
-trade_balance,2026 M09,2026-09-01,-8523.8
+trade_balance,2026 M01,2026-01-01,2126.5
+trade_balance,2026 M02,2026-02-01,-1403.3
+trade_balance,2026 M03,2026-03-01,-766.9
+trade_balance,2026 M04,2026-04-01,-5379.2
+trade_balance,2026 M05,2026-05-01,-3395.7
+trade_balance,2026 M06,2026-06-01,-4039.8
+trade_balance,2026 M07,2026-07-01,-6876.1
+trade_balance,2026 M08,2026-08-01,-9689.8
+trade_balance,2026 M09,2026-09-01,-2516.2
+trade_balance,2026 M10,2026-10-01,-5641.0
 unemployment_rate,2010 M01,2010-01-01,12.9
 unemployment_rate,2010 M02,2010-02-01,13.2
 unemployment_rate,2010 M03,2010-03-01,13.0
@@ -8733,6 +8778,7 @@ unemployment_rate,2026 M07,2026-07-01,5.8
 unemployment_rate,2026 M08,2026-08-01,5.8
 unemployment_rate,2026 M09,2026-09-01,5.8
 unemployment_rate,2026 M10,2026-10-01,5.8
+unemployment_rate,2026 M11,2026-11-01,5.8
 usd_pln,2010 M01,2010-01-01,285.18
 usd_pln,2010 M02,2010-02-01,293.85
 usd_pln,2010 M03,2010-03-01,286.72
@@ -8935,6 +8981,7 @@ usd_pln,2026 M07,2026-07-01,378.11
 usd_pln,2026 M08,2026-08-01,372.0
 usd_pln,2026 M09,2026-09-01,377.31
 usd_pln,2026 M10,2026-10-01,390.79
+usd_pln,2026 M11,2026-11-01,399.89
 wage,2010 M01,2010-01-01,3231.13
 wage,2010 M02,2010-02-01,3288.29
 wage,2010 M03,2010-03-01,3493.42
@@ -9137,6 +9184,7 @@ wage,2026 M07,2026-07-01,9509.02
 wage,2026 M08,2026-08-01,9259.54
 wage,2026 M09,2026-09-01,9266.48
 wage,2026 M10,2026-10-01,9405.19
+wage,2026 M11,2026-11-01,9597.3
 wage_yoy,2010 M01,2010-01-01,100.5
 wage_yoy,2010 M02,2010-02-01,102.9
 wage_yoy,2010 M03,2010-03-01,104.8
@@ -9339,3 +9387,4 @@ wage_yoy,2026 M07,2026-07-01,106.8
 wage_yoy,2026 M08,2026-08-01,105.6
 wage_yoy,2026 M09,2026-09-01,105.9
 wage_yoy,2026 M10,2026-10-01,106.1
+wage_yoy,2026 M11,2026-11-01,105.7

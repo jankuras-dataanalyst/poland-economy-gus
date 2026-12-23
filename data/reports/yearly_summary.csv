@@ -31,6 +31,7 @@ consumer_confidence,Current consumer confidence indicator,Consumer sentiment,bal
 consumer_confidence,Current consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers),2023,12,-26.31,-38.1,-15.1
 consumer_confidence,Current consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers),2024,12,-14.02,-17.1,-11.5
 consumer_confidence,Current consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers),2025,12,-12.54,-16.5,-8.3
+consumer_confidence,Current consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers),2026,12,-11.53,-14.2,-9.1
 consumer_confidence_leading,Leading consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers),2010,12,-23.48,-27.2,-16.3
 consumer_confidence_leading,Leading consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers),2011,12,-29.8,-37.4,-26.6
 consumer_confidence_leading,Leading consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers),2012,12,-36.72,-40.6,-33.7
@@ -47,6 +48,7 @@ consumer_confidence_leading,Leading consumer confidence indicator,Consumer senti
 consumer_confidence_leading,Leading consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers),2023,12,-14.83,-27.6,-6.4
 consumer_confidence_leading,Leading consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers),2024,12,-8.66,-11.6,-3.8
 consumer_confidence_leading,Leading consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers),2025,12,-7.93,-11.8,-4.3
+consumer_confidence_leading,Leading consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers),2026,12,-8.57,-11.2,-6.7
 cpi_mom,Consumer prices (CPI) month on month,Prices,index (previous month = 100),2010,12,100.26,99.6,100.6
 cpi_mom,Consumer prices (CPI) month on month,Prices,index (previous month = 100),2011,12,100.38,99.6,101.2
 cpi_mom,Consumer prices (CPI) month on month,Prices,index (previous month = 100),2012,12,100.21,99.5,100.7
@@ -621,6 +623,7 @@ sentiment_big_purchases,Major purchases in the near future,Consumer sentiment,ba
 sentiment_big_purchases,Major purchases in the near future,Consumer sentiment,balance (positive minus negative answers),2023,12,-36.93,-42.6,-30.0
 sentiment_big_purchases,Major purchases in the near future,Consumer sentiment,balance (positive minus negative answers),2024,12,-27.53,-29.9,-25.1
 sentiment_big_purchases,Major purchases in the near future,Consumer sentiment,balance (positive minus negative answers),2025,12,-27.57,-30.9,-24.6
+sentiment_big_purchases,Major purchases in the near future,Consumer sentiment,balance (positive minus negative answers),2026,12,-26.53,-28.2,-22.3
 sentiment_economy,Economic situation in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2010,12,-18.86,-27.5,-8.4
 sentiment_economy,Economic situation in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2011,12,-30.82,-39.6,-22.7
 sentiment_economy,Economic situation in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2012,12,-38.02,-42.0,-34.2
@@ -637,6 +640,7 @@ sentiment_economy,Economic situation in the next 12 months,Consumer sentiment,ba
 sentiment_economy,Economic situation in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2023,12,-25.53,-43.5,-9.8
 sentiment_economy,Economic situation in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2024,12,-16.58,-23.1,-8.7
 sentiment_economy,Economic situation in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2025,12,-18.06,-24.2,-11.5
+sentiment_economy,Economic situation in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2026,12,-20.0,-25.3,-13.9
 sentiment_household_finances,Household finances in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2010,12,-8.13,-13.1,-3.4
 sentiment_household_finances,Household finances in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2011,12,-14.67,-20.5,-10.4
 sentiment_household_finances,Household finances in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2012,12,-18.5,-20.7,-15.4
@@ -653,6 +657,7 @@ sentiment_household_finances,Household finances in the next 12 months,Consumer s
 sentiment_household_finances,Household finances in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2023,12,-13.55,-27.3,-3.9
 sentiment_household_finances,Household finances in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2024,12,-6.34,-10.5,-1.0
 sentiment_household_finances,Household finances in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2025,12,-4.58,-8.1,-1.2
+sentiment_household_finances,Household finances in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2026,12,-4.04,-7.7,-1.9
 sentiment_prices,Consumer prices in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2010,12,40.95,31.6,50.6
 sentiment_prices,Consumer prices in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2011,12,43.0,33.2,58.1
 sentiment_prices,Consumer prices in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2012,12,43.23,38.5,52.0
@@ -669,6 +674,7 @@ sentiment_prices,Consumer prices in the next 12 months,Consumer sentiment,balanc
 sentiment_prices,Consumer prices in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2023,12,15.83,9.7,32.3
 sentiment_prices,Consumer prices in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2024,12,22.37,12.4,30.1
 sentiment_prices,Consumer prices in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2025,12,23.25,18.2,27.1
+sentiment_prices,Consumer prices in the next 12 months,Consumer sentiment,balance (positive minus negative answers),2026,12,24.36,19.8,33.3
 sentiment_saving,Saving money in the future,Consumer sentiment,balance (positive minus negative answers),2010,12,-32.01,-36.8,-29.3
 sentiment_saving,Saving money in the future,Consumer sentiment,balance (positive minus negative answers),2011,12,-36.09,-38.0,-33.8
 sentiment_saving,Saving money in the future,Consumer sentiment,balance (positive minus negative answers),2012,12,-36.92,-40.0,-34.7
@@ -685,6 +691,7 @@ sentiment_saving,Saving money in the future,Consumer sentiment,balance (positive
 sentiment_saving,Saving money in the future,Consumer sentiment,balance (positive minus negative answers),2023,12,-6.09,-13.5,2.0
 sentiment_saving,Saving money in the future,Consumer sentiment,balance (positive minus negative answers),2024,12,4.48,2.2,8.3
 sentiment_saving,Saving money in the future,Consumer sentiment,balance (positive minus negative answers),2025,12,11.22,7.4,14.3
+sentiment_saving,Saving money in the future,Consumer sentiment,balance (positive minus negative answers),2026,12,13.93,12.1,16.3
 sentiment_unemployment,Unemployment in the next 12 months (inverted),Consumer sentiment,balance (positive minus negative answers),2010,12,-34.43,-46.5,-22.9
 sentiment_unemployment,Unemployment in the next 12 months (inverted),Consumer sentiment,balance (positive minus negative answers),2011,12,-36.98,-52.3,-25.8
 sentiment_unemployment,Unemployment in the next 12 months (inverted),Consumer sentiment,balance (positive minus negative answers),2012,12,-53.36,-65.7,-43.5
@@ -701,6 +708,7 @@ sentiment_unemployment,Unemployment in the next 12 months (inverted),Consumer se
 sentiment_unemployment,Unemployment in the next 12 months (inverted),Consumer sentiment,balance (positive minus negative answers),2023,12,-14.14,-27.2,-5.7
 sentiment_unemployment,Unemployment in the next 12 months (inverted),Consumer sentiment,balance (positive minus negative answers),2024,12,-16.25,-23.0,-7.7
 sentiment_unemployment,Unemployment in the next 12 months (inverted),Consumer sentiment,balance (positive minus negative answers),2025,12,-20.28,-24.3,-16.2
+sentiment_unemployment,Unemployment in the next 12 months (inverted),Consumer sentiment,balance (positive minus negative answers),2026,12,-24.18,-26.6,-22.2
 trade_balance,Trade balance,Foreign trade,million PLN,2010,12,-4596.87,-7112.5,-2335.5
 trade_balance,Trade balance,Foreign trade,million PLN,2011,12,-5386.14,-6888.7,-3456.1
 trade_balance,Trade balance,Foreign trade,million PLN,2012,12,-3725.75,-6597.7,-819.6
