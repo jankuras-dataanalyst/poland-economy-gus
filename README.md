@@ -12,6 +12,8 @@ automatically.
 
 ## What the data shows
 
+Findings from the October 2026 bulletin. The files in `data/` update by themselves, so the newest numbers there can differ from this table.
+
 | Topic | Finding |
 |---|---|
 | Inflation | Peaked at **18.4% in February 2023**, after **28 months of deflation** in 2014–2016 |
@@ -64,7 +66,7 @@ monthly sheet by the start of its name.
 
 - **GUS revises old numbers.** Comparing the April and October 2026 bulletins, **77 of 9,062 values changed**,
   mostly foreign trade (exports, imports) and pensions. Every update writes such changes to
-  `data/revisions_log.csv`.
+  [`data/revisions_log.csv`](data/revisions_log.csv); the first automatic one (November 2026) logged 35 of them.
 - **Missing values are dots.** `"."` means "no data yet"; the script skips them.
 - **Indices, not levels.** Many series are published as *same period last year = 100*. The SQL and Power BI
   measures turn them into % change (value − 100).
