@@ -1,0 +1,50 @@
+series_id,name,category,unit
+population,Population,Demography,thousand people
+employment,Average paid employment (enterprise sector),Labour market,thousand FTE
+employment_yoy,"Average paid employment (enterprise sector), change",Labour market,% change from a year earlier
+unemployment_rate,Registered unemployment rate,Labour market,%
+wage,Average gross wage (enterprise sector),Wages and pensions,PLN
+wage_yoy,Average gross wage (enterprise sector) nominal,Wages and pensions,% change from a year earlier
+real_wage_yoy,Average gross wage (enterprise sector) real,Wages and pensions,% change from a year earlier
+pension,Average gross pension (non-agricultural system),Wages and pensions,PLN
+real_pension_yoy,Average gross pension (non-agricultural system) real,Wages and pensions,% change from a year earlier
+money_supply_m3,Money supply M3,Money and interest rates,billion PLN
+nbp_reference_rate,NBP reference interest rate,Money and interest rates,%
+ppi_yoy,Producer prices in industry (PPI),Prices,% change from a year earlier
+cpi_yoy,Consumer prices (CPI),Prices,% change from a year earlier
+cpi_mom,Consumer prices (CPI) month on month,Prices,% change from the previous month
+eur_pln,Average EUR exchange rate (per 100 EUR),Money and interest rates,PLN
+usd_pln,Average USD exchange rate (per 100 USD),Money and interest rates,PLN
+industrial_production_yoy,Industrial production,Industry and construction,% change from a year earlier
+manufacturing_yoy,Manufacturing production,Industry and construction,% change from a year earlier
+construction_yoy,Construction output,Industry and construction,% change from a year earlier
+industrial_production_sa,Industrial production (seasonally adjusted),Industry and construction,index (2021 = 100)
+industrial_orders_yoy,New orders in industry,Industry and construction,% change from a year earlier
+hard_coal,Hard coal production,Energy,thousand tonnes
+electricity,Electricity production,Energy,GWh
+dwellings_completed,Dwellings completed,Housing,dwellings
+retail_sales_yoy,Retail sales (constant prices),Retail,% change from a year earlier
+exports,Exports,Foreign trade,million PLN
+imports,Imports,Foreign trade,million PLN
+trade_balance,Trade balance,Foreign trade,million PLN
+gdp_yoy,GDP (real),GDP,% change from a year earlier
+household_consumption_yoy,Household consumption (real),GDP,% change from a year earlier
+investment_yoy,Gross fixed capital formation (real),GDP,% change from a year earlier
+gdp_qoq_sa,GDP (real; seasonally adjusted) quarter on quarter,GDP,% change from the previous quarter
+retail_total_real_yoy,Retail sales: total,Retail,% change from a year earlier
+retail_cars_real_yoy,Retail sales: motor vehicles and parts,Retail,% change from a year earlier
+retail_fuels_real_yoy,Retail sales: fuels,Retail,% change from a year earlier
+retail_food_real_yoy,Retail sales: food and beverages,Retail,% change from a year earlier
+retail_pharma_real_yoy,Retail sales: pharmaceuticals and cosmetics,Retail,% change from a year earlier
+retail_clothing_real_yoy,Retail sales: clothing and footwear,Retail,% change from a year earlier
+retail_furniture_real_yoy,Retail sales: furniture and electronics,Retail,% change from a year earlier
+retail_books_real_yoy,Retail sales: books and press,Retail,% change from a year earlier
+retail_other_real_yoy,Retail sales: other,Retail,% change from a year earlier
+consumer_confidence,Current consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers)
+consumer_confidence_leading,Leading consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers)
+sentiment_household_finances,Household finances in the next 12 months,Consumer sentiment,balance (positive minus negative answers)
+sentiment_economy,Economic situation in the next 12 months,Consumer sentiment,balance (positive minus negative answers)
+sentiment_prices,Consumer prices in the next 12 months,Consumer sentiment,balance (positive minus negative answers)
+sentiment_unemployment,Unemployment in the next 12 months (inverted),Consumer sentiment,balance (positive minus negative answers)
+sentiment_big_purchases,Major purchases in the near future,Consumer sentiment,balance (positive minus negative answers)
+sentiment_saving,Saving money in the future,Consumer sentiment,balance (positive minus negative answers)

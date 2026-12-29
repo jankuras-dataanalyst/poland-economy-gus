@@ -1,0 +1,50 @@
+series_id,sheet,column,expected_title,name,category,unit
+population,table 1 monthly,1,Ludność,Population,Demography,thousand people
+employment,table 1 monthly,2,Przeciętne zatrudnienie,Average paid employment (enterprise sector),Labour market,thousand FTE
+employment_yoy,table 1 monthly,4,Przeciętne zatrudnienie,"Average paid employment (enterprise sector), change",Labour market,% change from a year earlier
+unemployment_rate,table 1 monthly,6,Stopa bezrobocia,Registered unemployment rate,Labour market,%
+wage,table 1 monthly,7,nominalne,Average gross wage (enterprise sector),Wages and pensions,PLN
+wage_yoy,table 1 monthly,8,nominalne,Average gross wage (enterprise sector) nominal,Wages and pensions,% change from a year earlier
+real_wage_yoy,table 1 monthly,11,realne,Average gross wage (enterprise sector) real,Wages and pensions,% change from a year earlier
+pension,table 1 monthly,13,nominalna,Average gross pension (non-agricultural system),Wages and pensions,PLN
+real_pension_yoy,table 1 monthly,17,realna,Average gross pension (non-agricultural system) real,Wages and pensions,% change from a year earlier
+money_supply_m3,table 1 monthly,27,M3,Money supply M3,Money and interest rates,billion PLN
+nbp_reference_rate,table 1 monthly,30,referencyjna,NBP reference interest rate,Money and interest rates,%
+ppi_yoy,table 1 monthly,47,Wskaźniki cen produkcji sprzedanej przemysłu,Producer prices in industry (PPI),Prices,% change from a year earlier
+cpi_yoy,table 1 monthly,65,usług konsumpcyjnych,Consumer prices (CPI),Prices,% change from a year earlier
+cpi_mom,table 1 monthly,66,usług konsumpcyjnych,Consumer prices (CPI) month on month,Prices,% change from the previous month
+eur_pln,table 1 monthly,73,100 EUR,Average EUR exchange rate (per 100 EUR),Money and interest rates,PLN
+usd_pln,table 1 monthly,74,100 USD,Average USD exchange rate (per 100 USD),Money and interest rates,PLN
+industrial_production_yoy,table 1 monthly,82,Produkcja sprzedana przemysłu,Industrial production,Industry and construction,% change from a year earlier
+manufacturing_yoy,table 1 monthly,84,przetwórstwo przemysłowe,Manufacturing production,Industry and construction,% change from a year earlier
+construction_yoy,table 1 monthly,87,Produkcja budowlano-montażowa,Construction output,Industry and construction,% change from a year earlier
+industrial_production_sa,table 1 monthly,94,seasonally adjusted,Industrial production (seasonally adjusted),Industry and construction,index (2021 = 100)
+industrial_orders_yoy,table 1 monthly,113,Nowe zamówienia,New orders in industry,Industry and construction,% change from a year earlier
+hard_coal,table 1 monthly,118,węgla kamiennego,Hard coal production,Energy,thousand tonnes
+electricity,table 1 monthly,120,energii elektrycznej,Electricity production,Energy,GWh
+dwellings_completed,table 1 monthly,122,Mieszkania oddane,Dwellings completed,Housing,dwellings
+retail_sales_yoy,table 1 monthly,128,Sprzedaż detaliczna,Retail sales (constant prices),Retail,% change from a year earlier
+exports,table 1 monthly,132,eksport,Exports,Foreign trade,million PLN
+imports,table 1 monthly,133,import,Imports,Foreign trade,million PLN
+trade_balance,table 1 monthly,134,saldo,Trade balance,Foreign trade,million PLN
+gdp_yoy,table 1 quarterly,1,Produkt krajowy brutto,GDP (real),GDP,% change from a year earlier
+household_consumption_yoy,table 1 quarterly,3,spożycie,Household consumption (real),GDP,% change from a year earlier
+investment_yoy,table 1 quarterly,4,nakłady brutto na środki trwałe,Gross fixed capital formation (real),GDP,% change from a year earlier
+gdp_qoq_sa,table 1 quarterly,5,seasonally adjusted,GDP (real; seasonally adjusted) quarter on quarter,GDP,% change from the previous quarter
+retail_total_real_yoy,table 54 monthly,21,Ogółem,Retail sales: total,Retail,% change from a year earlier
+retail_cars_real_yoy,table 54 monthly,22,pojazdy samochodowe,Retail sales: motor vehicles and parts,Retail,% change from a year earlier
+retail_fuels_real_yoy,table 54 monthly,23,paliwa,Retail sales: fuels,Retail,% change from a year earlier
+retail_food_real_yoy,table 54 monthly,24,żywność,Retail sales: food and beverages,Retail,% change from a year earlier
+retail_pharma_real_yoy,table 54 monthly,26,farmaceutyki,Retail sales: pharmaceuticals and cosmetics,Retail,% change from a year earlier
+retail_clothing_real_yoy,table 54 monthly,27,tekstylia,Retail sales: clothing and footwear,Retail,% change from a year earlier
+retail_furniture_real_yoy,table 54 monthly,28,meble,Retail sales: furniture and electronics,Retail,% change from a year earlier
+retail_books_real_yoy,table 54 monthly,29,prasa,Retail sales: books and press,Retail,% change from a year earlier
+retail_other_real_yoy,table 54 monthly,30,pozostałe,Retail sales: other,Retail,% change from a year earlier
+consumer_confidence,table 61 monthly,1,Bieżący wskaźnik,Current consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers)
+consumer_confidence_leading,table 61 monthly,2,Wyprzedzający wskaźnik,Leading consumer confidence indicator,Consumer sentiment,balance (positive minus negative answers)
+sentiment_household_finances,table 61 monthly,3,sytuacji finansowej,Household finances in the next 12 months,Consumer sentiment,balance (positive minus negative answers)
+sentiment_economy,table 61 monthly,4,sytuacji ekonomicznej,Economic situation in the next 12 months,Consumer sentiment,balance (positive minus negative answers)
+sentiment_prices,table 61 monthly,5,cen konsumpcyjnych,Consumer prices in the next 12 months,Consumer sentiment,balance (positive minus negative answers)
+sentiment_unemployment,table 61 monthly,6,bezrobocia,Unemployment in the next 12 months (inverted),Consumer sentiment,balance (positive minus negative answers)
+sentiment_big_purchases,table 61 monthly,7,ważne zakupy,Major purchases in the near future,Consumer sentiment,balance (positive minus negative answers)
+sentiment_saving,table 61 monthly,8,oszczędzanie,Saving money in the future,Consumer sentiment,balance (positive minus negative answers)

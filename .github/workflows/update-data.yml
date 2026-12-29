@@ -1,0 +1,35 @@
+# Runs step 1 and step 2 on GitHub every Monday and saves the new data in this repository.
+name: Update GUS data
+
+on:
+  schedule:
+    - cron: "0 7 * * 1"  # every Monday at 7:00 UTC; a new bulletin comes out about once a month
+  workflow_dispatch:  # a button on GitHub to start it by hand
+
+permissions:
+  contents: write  # needed to save the new files
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Copy the repository and install Python with the libraries.
+      # The long numbers are the exact versions of these two official GitHub actions.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+
+      # Download and prepare the data
+      - run: python 1_download_data.py
+      - run: python 2_prepare_data.py
+
+      # Save the files, but only if there is something new
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --staged --quiet || git commit -m "Update data"
+          git push
